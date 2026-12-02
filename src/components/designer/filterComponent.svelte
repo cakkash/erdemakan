@@ -10,7 +10,7 @@
 
     const categories = [
         "Spaces & Installations",
-        "Furnitures & Accessories",
+        "Furniture & Accessories",
         "Objects & Products",
         "Personal Accessories"
     ]

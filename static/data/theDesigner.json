@@ -1,174 +1,775 @@
 {
   "success": {
-    "works": [
+    "commissioned_works": [
       {
         "id": 1,
-        "img": "/img/works/work-1/works-img.jpg",
-        "img_mobile": "/img/works/work-1/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-1/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-1/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2006",
-        "title": "Grandbazaar Sofa<br/>Turkish Reforms Collection",
-        "desc": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Furnitures & Accessories",
-        "type": ""
+        "img": "/img/commissioned-works/work-1/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-1/works-mobile-img.jpg",
+        "alt": "Kuwait Souk Shop",
+        "year": 2006,
+        "tag": "Multibrand Retail Interior",
+        "title": "Kuwait Souk Shop",
+        "subtitle": "Order Within Apparent Chaos",
+        "meta": "VILLA MODA · 2006",
+        "desc": [
+          "When Villa Moda planned a luxury store inside an old building in Kuwait’s traditional souk, the challenge was to bring Eastern and Western ideas of space together.",
+          "Instead of a Cartesian grid, I organised the interior using star-based geometric patterns. This system determined where and how products were displayed. From above, the plan follows a precise geometric order. At eye level, it recreates the layered, seemingly spontaneous experience of a traditional market."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
       },
       {
         "id": 2,
-        "img": "/img/works/work-2/works-img.jpg",
-        "img_mobile": "/img/works/work-2/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-2/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-2/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2021",
-        "title": "Heritage<br/>Ceramic Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Gorbon</strong></p><p>Gorbon is one of Türkiye's longest-established ceramic brands. I had known the company for two generations, and when the third generation took over, that long relationship became the starting point for the Heritage Collection.</p><p>We laid out forty years of Gorbon production and selected thirty forms from the archive. I reduced each one to its essential geometry, redrew the proportions so the pieces related to one another, and applied a new shared colour palette. The collection is built from Gorbon's own history, but designed as a new family rather than a reproduction of the past.</p>",
-        "category": "Objects & Products",
-        "type": ""
+        "img": "/img/commissioned-works/work-2/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-2/works-mobile-img.jpg",
+        "alt": "Soundgarden",
+        "year": 2023,
+        "tag": "Speaker Cover Design",
+        "title": "Soundgarden",
+        "subtitle": "Listening Through Ornament",
+        "meta": "BANG & OLUFSEN · 2023",
+        "desc": [
+          "Soundgarden brings existing İznik-inspired tile patterns to an unexpected surface: a speaker cover. Originally designed for ceramics, the motifs were adapted for Bang & Olufsen’s global collection, placing traditional ornament in a technological context.",
+          "The patterns change how the speaker relates to its surroundings. Sound seems to pass through a decorative surface, joining historic ceramic ornament with present-day audio technology."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
       },
       {
         "id": 3,
-        "img": "/img/works/work-3/works-img.jpg",
-        "img_mobile": "/img/works/work-3/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-3/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-3/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2022",
-        "title": "Into The Woods<br/>Jewellery Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Runda</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Personal Accessories",
-        "type": ""
+        "img": "/img/commissioned-works/work-3/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-3/works-mobile-img.jpg",
+        "alt": "Brand Experience for Divan",
+        "year": 2005,
+        "tag": "Retail & Packaging Design",
+        "title": "Brand Experience for Divan",
+        "subtitle": "The Patisserie as a Jewellery Shop",
+        "meta": "DIVAN · 2005",
+        "desc": [
+          "I approached Divan’s patisseries as jewellery shops, where confectionery could be presented with the care usually reserved for precious objects. The barrier between customers and staff was reduced, letting visitors move freely through the space as guests rather than shoppers.",
+          "The same attention extended to packaging and the pralines themselves. I redesigned their sizes, shapes and arrangement so the eye could travel naturally across the open box. Interiors, packaging and graphics were developed as a single project, and commercial success followed quickly."
+        ],
+        "credits": [],
+        "case_link": "turkish-reforms-collection",
+        "category": "Spaces & Installations"
       },
       {
         "id": 4,
-        "img": "/img/works/work-4/works-img.jpg",
-        "img_mobile": "/img/works/work-4/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-4/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-4/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2009",
-        "title": "Centerpieces",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Armaggan</strong></p><p>Between 2007 and 2010, I designed close to one hundred products that together helped establish Armaggan's identity. The collection consisted mainly of centrepieces and objects combining precious materials such as silver and marble with glass, porcelain and wood.</p><p>The work drew on cultural memory without relying on literal references. Its character came from proportion, material contrast and demanding craft detail. Many pieces required close work with specialist makers, bringing traditional techniques into a contemporary product language.</p>",
-        "category": "Objects & Products",
-        "type": ""
+        "img": "/img/commissioned-works/work-4/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-4/works-mobile-img.jpg",
+        "alt": "Into the Woods",
+        "year": 2022,
+        "tag": "Jewellery Collection",
+        "title": "Into the Woods",
+        "subtitle": "Nature, Caught in the Light",
+        "meta": "RUNDA · 2022",
+        "desc": [
+          "Into the Woods started from a question: how can gold carry the character of nature without simply imitating its forms? The collection was developed for Runda, a new-generation jewellery brand combining family craftsmanship with an environmentally conscious approach, and is made from recycled gold.",
+          "The answer lay in texture. Woody, organic details were worked into the gold at micro scale and reproduced in serial production. These surfaces catch light differently from polished metal, producing shifting reflections and highlights. Conceived primarily for women, the collection also includes several bolder pieces for men."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Personal Accessories"
       },
       {
         "id": 5,
-        "img": "/img/works/work-5/works-img.jpg",
-        "img_mobile": "/img/works/work-5/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-5/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-5/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2022",
-        "title": "Studio Furniture Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Duduu</strong></p><p>Dudu was founded as a collaborative initiative by a group of designers producing their own work. For the collective, I explored a simple question: how can furniture feel distinctly modern without becoming cold or unfamiliar?</p><p>The collection also questioned how much a product family should prescribe the room around it. The pieces share a clear relationship, but were never intended to create a complete “total look.” Each has enough character to stand on its own, while leaving room for other furniture, objects and the life already present in a home.</p>",
-        "category": "Furnitures & Accessories",
-        "type": ""
+        "img": "/img/commissioned-works/work-5/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-5/works-mobile-img.jpg",
+        "alt": "Nicole Collection",
+        "year": 2025,
+        "tag": "Tableware",
+        "title": "Nicole Collection",
+        "subtitle": "The New Collector",
+        "meta": "BONNA · 2025",
+        "desc": [
+          "Nicole takes its name from “New Collector”. Each piece starts from a familiar, classical tableware form, yet the collection looks as if a collector assembled it over time. Small differences in shape, proportion and surface detail give each piece its own character, while a shared sensibility holds them together. I wanted a collection that feels collected rather than designed as a matching set."
+        ],
+        "credits": [
+          {
+            "label": "3D Development",
+            "value": "Tuğba Şitil, Mustafa Bekiroğlu (Bonna in-house design team)"
+          },
+          {
+            "label": "Manufacturer",
+            "value": "Bonna Premium Porcelain"
+          },
+          {
+            "label": "Awards",
+            "value": "LOOP Design Awards 2026 — Category Winner & New Talent Award, Product Design / Kitchen and Household Design"
+          }
+        ],
+        "case_link": null,
+        "category": "Objects & Products"
       },
       {
         "id": 6,
-        "img": "/img/works/work-6/works-img.jpg",
-        "img_mobile": "/img/works/work-6/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-6/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-6/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2023",
-        "title": "Soundgarden Cover Design<br/>Global Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Bang & Olufsen</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Objects & Products",
-        "type": ""
+        "img": "/img/commissioned-works/work-6/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-6/works-mobile-img.jpg",
+        "alt": "NEXT",
+        "year": 2022,
+        "tag": "Exhibition & Brand Spaces",
+        "title": "NEXT",
+        "subtitle": "From Space to Content",
+        "meta": "VITRA · 2022",
+        "desc": [
+          "In 2012, before I became VitrA’s design director, I was commissioned to design the brand’s first innovation exhibition space. Ten years later I returned to renew it as NEXT.",
+          "By then my relationship with the space had changed. Over eight years I had designed new products and commissioned others, working with Boğaç Şimşir and colleagues across design, innovation and marketing on work that questioned expectations of both function and aesthetics. NEXT gave this changed VitrA a spatial expression. This time I was shaping not only the space but much of what it held."
+        ],
+        "credits": [],
+        "case_link": "case-study-6",
+        "category": "Spaces & Installations"
       },
       {
         "id": 7,
-        "img": "/img/works/work-7/works-img.jpg",
-        "img_mobile": "/img/works/work-7/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-7/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-7/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2003",
-        "title": "Istanbul Alphabet Decorative Objects<br/>Turkish Reforms Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">maybedesign</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Objects & Products",
-        "type": ""
+        "img": "/img/commissioned-works/work-7/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-7/works-mobile-img.jpg",
+        "alt": "Atypique Chairs",
+        "year": 2025,
+        "tag": "Seating Collection",
+        "title": "Atypique Chairs",
+        "subtitle": "Familiar at First Sight",
+        "meta": "FÖRNI · 2025",
+        "desc": [
+          "Few objects carry as much collective memory as the chair. Atypique therefore reconsiders familiar seating typologies instead of searching for an unfamiliar form.",
+          "The two chairs reinterpret well-known features through new proportions and construction, balancing visual lightness with structural strength, and appearance with comfort. I wanted something that feels immediately familiar, yet different enough to earn a lasting place of its own."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
       },
       {
         "id": 8,
-        "img": "/img/works/work-8/works-img.jpg",
-        "img_mobile": "/img/works/work-8/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-8/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-8/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2006",
-        "title": "Villa Moda<br/>Multibrand Retail Shop Design",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Kuwait Old Souk</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Spaces & Installations",
-        "type": ""
+        "img": "/img/commissioned-works/work-8/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-8/works-mobile-img.jpg",
+        "alt": "Selpak Wave Dispensers",
+        "year": 2012,
+        "tag": "Washroom & Kitchen Equipment",
+        "title": "Selpak Wave Dispensers",
+        "subtitle": "Shaped by the Movement of Paper",
+        "meta": "SELPAK · 2012",
+        "desc": [
+          "The Wave family of paper and soap dispensers takes its visual cue from the movement of paper itself, giving products for different hygiene needs and installation settings a single formal language.",
+          "The designs also respond to frequent use, refilling and maintenance in public washrooms and professional kitchens. More than a decade later, the family is still used across hundreds of thousands of locations."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
       },
       {
         "id": 9,
-        "img": "/img/works/work-9/works-img.jpg",
-        "img_mobile": "/img/works/work-9/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-9/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-9/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2000",
-        "title": "Cocktail Sculpture",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Mey</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Spaces & Installations",
-        "type": ""
+        "img": "/img/commissioned-works/work-9/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-9/works-mobile-img.jpg",
+        "alt": "Greenline Collection",
+        "year": 2013,
+        "tag": "Sustainable Office Furniture",
+        "title": "Greenline Collection",
+        "subtitle": "Sustainability Before the First Sketch",
+        "meta": "ERSA · 2013",
+        "desc": [
+          "Greenline brought life cycle assessment into the furniture design process. I designed the collection, with engineering by Boğaç Şimşir. Materials, manufacturing, use and lifespan were weighed alongside aesthetics, function and cost from the earliest decisions, without compromising the products’ practical or visual qualities.",
+          "Big Binder, Corner Table, Lectern and Station received the Green Good Design Award in 2015, followed by Grid, a dividing panel and plant unit, in 2018. Years later, the designs remain in Ersa’s portfolio, extending the useful life that was central to the original brief."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
       },
       {
         "id": 10,
-        "img": "/img/works/work-10/works-img.jpg",
-        "img_mobile": "/img/works/work-10/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-10/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-10/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2015",
-        "title": "O salad bowls<br/>HIP collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Bora Plastic</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Objects & Products",
-        "type": ""
+        "img": "/img/commissioned-works/work-10/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-10/works-mobile-img.jpg",
+        "alt": "NUDE Glass Collection",
+        "year": 2024,
+        "tag": "Glassware & Bedroom Accessories",
+        "title": "NUDE Glass Collection",
+        "subtitle": "Little Gestures for Everyday Life",
+        "meta": "NUDE · 2015–2024",
+        "desc": [
+          "The idea was to bring glass into the bedroom in unexpected ways. Bedside carafes take on personality through subtle facial expressions, lamps hide small storage spaces like hollows in a tree, and other pieces hold or display jewellery.",
+          "Each object has its own form and purpose, yet all share an interest in small gestures. Like members of the same club, they are different but clearly related. The collection has enjoyed sustained interest and strong sales since its launch."
+        ],
+        "credits": [],
+        "case_link": "case-study-5",
+        "category": "Objects & Products"
       },
       {
         "id": 11,
-        "img": "/img/works/work-11/works-img.jpg",
-        "img_mobile": "/img/works/work-11/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-11/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-11/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2010",
-        "title": "Morphing Beads<br/>Turkish Reforms Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">maybedesign</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Personal Accessories",
-        "type": ""
+        "img": "/img/commissioned-works/work-11/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-11/works-mobile-img.jpg",
+        "alt": "Factory Entrance for VitrA",
+        "year": 2023,
+        "tag": "Architectural Installation",
+        "title": "Factory Entrance for VitrA",
+        "subtitle": "Bringing the Hidden into View",
+        "meta": "VITRA · 2023",
+        "desc": [
+          "VitrA’s new concealed cistern system, combining high performance, durability and rapid installation, led to the construction of a dedicated factory. The engineering achievement created an unusual opportunity: the entrance could express the ambition behind the facility.",
+          "Taking the cistern itself as inspiration, I designed a space that conveys its performance, strength and feel in both technical and emotional terms. Suspended from the ceiling, the product’s components hang in space as an exploded view, allowing visitors to walk around an object that normally stays hidden inside the wall. Dedicated displays invite closer study of its patented parts."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
       },
       {
         "id": 12,
-        "img": "/img/works/work-12/works-img.jpg",
-        "img_mobile": "/img/works/work-12/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-12/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-12/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2013",
-        "title": "Corner side table<br/>Greenline Collection",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Ersa</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Furnitures & Accessories",
-        "type": ""
+        "img": "/img/commissioned-works/work-12/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-12/works-mobile-img.jpg",
+        "alt": "Heritage",
+        "year": 2021,
+        "tag": "Ceramic Collection",
+        "title": "Heritage",
+        "subtitle": "Fifty Years of Ceramics, Reimagined",
+        "meta": "GORBON · 2021",
+        "desc": [
+          "Heritage revisits five decades of ceramic production at Gorbon, a name closely tied to Türkiye’s ceramic history since the 1960s. I selected pieces from the company’s archives and reconsidered them through geometric abstraction, refined proportions and a shared colour palette.",
+          "Products from different periods now follow a common thread, able to stand alone or work together. Rather than reproducing the past, Heritage prepares these well-loved forms for another fifty years."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
       },
       {
         "id": 13,
-        "img": "/img/works/work-13/works-img.jpg",
-        "img_mobile": "/img/works/work-13/works-mobile-img.jpg",
-        "lb_img": "/img/lightbox/work-13/lightbox-img.jpg",
-        "lb_img_mobile": "/img/lightbox/work-13/lightbox-mobile-img.jpg",
-        "alt": "designer-works",
-        "year": "2004",
-        "title": "Somata Sala Dining Concept<br/>Sufi Kitchen Culture",
-        "desc": "<p style=\"margin:0 0 16px\"><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Arçelik</strong></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
-        "category": "Spaces & Installations",
-        "type": ""
+        "img": "/img/commissioned-works/work-13/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-13/works-mobile-img.jpg",
+        "alt": "Fusion Cooler Family",
+        "year": 2008,
+        "tag": "Commercial Refrigeration",
+        "title": "Fusion Cooler Family",
+        "subtitle": "It Sleeps When the Shop Closes",
+        "meta": "EFES PILSEN · 2008",
+        "desc": [
+          "Fusion was conceived as a family of commercial beverage coolers, bringing different sizes and configurations under one form. Produced in large numbers and distributed widely, the range gave Efes Pilsen a strong presence at the point of sale.",
+          "The design also addressed the cost of refrigeration. An Eco Mode lowered power consumption after closing hours without the cooler being unplugged, then brought it quickly back to serving temperature for the next day’s trade. In Eco Mode, energy use fell by up to 35%, cutting operating costs while reinforcing the brand on the shop floor."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 14,
+        "img": "/img/commissioned-works/work-14/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-14/works-mobile-img.jpg",
+        "alt": "Capsul Collection",
+        "year": 2024,
+        "tag": "Furniture",
+        "title": "Capsul Collection",
+        "subtitle": "Many Characters, One Household",
+        "meta": "NORDE · 2024",
+        "desc": [
+          "Capsul marks the beginning of my collaboration with Norde, a manufacturer of quality furniture. The collection spans domestic settings, from dining tables and chairs to modular sofas, armchairs and storage.",
+          "The pieces are not variations on a single leitmotif. Each has its own personality, yet all are designed to live together, adapt to different interiors and meet the realities of production and daily use."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 15,
+        "img": "/img/commissioned-works/work-15/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-15/works-mobile-img.jpg",
+        "alt": "Brand Installations",
+        "year": 2010,
+        "tag": "Sculptural Displays",
+        "title": "Brand Installations",
+        "subtitle": "Products as Protagonists",
+        "meta": "HTC, ABSOLUT, MEY · 2005–2010",
+        "desc": [
+          "These commissioned installations explore how a product’s meaning changes with the way it is displayed. For HTC, Narcist places a mobile phone among reflective surfaces arranged like miniature architecture. As in the myth of Narcissus, the object seems absorbed in its own image, each reflection revealing another aspect of its design.",
+          "For Absolut, Forbidden Fruit sets a vodka bottle inside a red spherical composition lit by intertwined chrome tubes. For Mey, Frozen Cocktail captures the moment a cocktail bursts from a shaker into the surrounding glasses, held still as an abstract sculpture."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
+      },
+      {
+        "id": 16,
+        "img": "/img/commissioned-works/work-16/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-16/works-mobile-img.jpg",
+        "alt": "Glass Works",
+        "year": 2020,
+        "tag": "Glassware & Decorative Objects",
+        "title": "Glass Works",
+        "subtitle": "Thinking Through Glass",
+        "meta": "PAŞABAHÇE · 2005–2020",
+        "desc": [
+          "Glass makes thickness, transparency and light part of an object’s character. Fifteen years of collaboration with Paşabahçe allowed me to explore these qualities across glassware and decorative objects.",
+          "Working with glass also means understanding how it is made. Forming techniques, production tolerances and the behaviour of the material shape even the smallest decisions. The projects combined the pleasure of experimenting with glass with the discipline of turning those experiments into objects ready for production."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 17,
+        "img": "/img/commissioned-works/work-17/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-17/works-mobile-img.jpg",
+        "alt": "ISH for VitrA",
+        "year": 2019,
+        "tag": "Exhibition Architecture",
+        "title": "ISH for VitrA",
+        "subtitle": "At Home on the World Stage",
+        "meta": "VITRA · 2019",
+        "desc": [
+          "At ISH in Frankfurt, the bathroom industry’s main international fair, VitrA needed to present its portfolio to a global audience as one brand.",
+          "Essential collections for broad markets and signature designs with stronger identities shared an open architecture. Consistent colours and materials let each keep its own voice, while the whole presented VitrA as a bathroom brand at ease on the international stage."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
+      },
+      {
+        "id": 18,
+        "img": "/img/commissioned-works/work-18/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-18/works-mobile-img.jpg",
+        "alt": "Centerpieces",
+        "year": 2009,
+        "tag": "Decorative Tabletop Objects",
+        "title": "Centerpieces",
+        "subtitle": "Many Pasts, One Table",
+        "meta": "ARMAGGAN · 2009",
+        "desc": [
+          "Centerpieces draws on the many civilisations layered in Türkiye’s cultural history, translating them into tabletop objects defined by refined materials and a high level of craftsmanship.",
+          "The project went beyond individual pieces. I developed dozens of objects with related proportions, materials and expressions, giving Armaggan a recognisable signature. Traditional references were reinterpreted through new forms, allowing the collection to carry its roots into the present."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 19,
+        "img": "/img/commissioned-works/work-19/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-19/works-mobile-img.jpg",
+        "alt": "HIP Collection",
+        "year": 2015,
+        "tag": "Plastic Tableware",
+        "title": "HIP Collection",
+        "subtitle": "Plastic, Taken Seriously",
+        "meta": "BORA PLASTIK · 2015",
+        "desc": [
+          "Plastic tableware is often associated with low cost and disposable design. HIP, short for Hello Injection Plastic, set out to change that perception with affordable, well-designed objects for the kitchen and table.",
+          "Simple geometries and carefully resolved details improve ordinary tasks, from preparing food to serving it. The designs avoid unnecessary features and look instead for small practical improvements that make each product easier and more pleasant to use."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 20,
+        "img": "/img/commissioned-works/work-20/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-20/works-mobile-img.jpg",
+        "alt": "Brand Experience for Rare Blossom",
+        "year": 2010,
+        "tag": "Packaging & Retail Design",
+        "title": "Brand Experience for Rare Blossom",
+        "subtitle": "Natural, Without the Clichés",
+        "meta": "RARE BLOSSOM · 2010",
+        "desc": [
+          "For this Turkish brand of certified natural and organic personal care products, I designed packaging and retail space as a single project. The challenge was to express naturalness without the clichés the category usually relies on.",
+          "Product identity and spatial design were developed together, shaping how products are presented, chosen and experienced. Customers meet the same restrained approach on the shelf, in their hands and across the store."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
+      },
+      {
+        "id": 21,
+        "img": "/img/commissioned-works/work-21/works-img.jpg",
+        "img_mobile": "/img/commissioned-works/work-21/works-mobile-img.jpg",
+        "alt": "UNICERA for VitrA",
+        "year": 2017,
+        "tag": "Exhibition Architecture",
+        "title": "UNICERA for VitrA",
+        "subtitle": "Out of the Box",
+        "meta": "VITRA · 2017",
+        "desc": [
+          "At UNICERA, VitrA showed bathroom products and ceramic tiles side by side, and the exhibition was designed to prove they belong to one environment. Its architecture starts from the geometry of shipping containers, from which oversized wall-like structures appear to grow.",
+          "These walls became the surfaces where tiles and bathroom collections met. A detailed CMF approach let colours, materials and finishes from both categories combine into complete settings or stand on their own, showing how naturally one completes the other."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
+      }
+    ],
+    "studio_works": [
+      {
+        "id": 1,
+        "img": "/img/studio-works/work-1/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-1/works-mobile-img.jpg",
+        "alt": "Grandbazaar Sofa",
+        "year": 2006,
+        "tag": "Experimental Furniture",
+        "title": "Grandbazaar Sofa",
+        "subtitle": "The Illusion of a Flying Carpet",
+        "meta": "TURKISH REFORMS PROJECT · 2006",
+        "desc": [
+          "Grandbazaar Sofa takes its cue from two images of the East: the flying carpet of myth and the merchants of the Grand Bazaar, seated on the very carpets they sell. A slender surface, apparently without support, seems to hover above the floor.",
+          "The illusion rests on structural engineering. Despite its delicate profile, the bench supports up to 500 kg."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 2,
+        "img": "/img/studio-works/work-2/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-2/works-mobile-img.jpg",
+        "alt": "Sentimental Modern",
+        "year": 2022,
+        "tag": "Furniture Collection",
+        "title": "Sentimental Modern",
+        "subtitle": "Modern Forms, Familiar Memories",
+        "meta": "DUDUU DESIGN COLLECTIVE, BY INVITATION · 2022",
+        "desc": [
+          "Sentimental Modern brings personal memories and everyday habits into dialogue with modernism. A bookshelf borrows the rational form of the cargo crate, a container made for carrying, and gives it unexpected warmth by running the wood grain in different directions. An armchair extends sideways to make room for sitting cross-legged.",
+          "Memory enters through use and material, not through nostalgic decoration."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 3,
+        "img": "/img/studio-works/work-3/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-3/works-mobile-img.jpg",
+        "alt": "Depozit",
+        "year": 2003,
+        "tag": "Whisky Tumblers",
+        "title": "Depozit",
+        "subtitle": "Reincarnated for Pleasure",
+        "meta": "REINCARNATION PROJECT · 2003 · RECYCLED BEER BOTTLES, HAND-CUT DECORATION",
+        "desc": [
+          "Depozit gives discarded beer bottles a second life as whisky tumblers. Each bottle is cut down and decorated with diamond-cut patterns drawn from traditional Bohemian crystal.",
+          "The contrast between mass-produced glass and labour-intensive craft lends a disposable container the character of a handmade vessel. The original batch numbers remain on the base, a trace of each bottle’s previous life."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 4,
+        "img": "/img/studio-works/work-4/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-4/works-mobile-img.jpg",
+        "alt": "Dining Otherwise",
+        "year": 2006,
+        "tag": "Spatial Installations",
+        "title": "Dining Otherwise",
+        "subtitle": "Food, Ritual and the Design of Space",
+        "meta": "SOMATA SALA: A-DESIGN FAIR, HILTON CONVENTION CENTER, ISTANBUL, 2004 · +/- ISTANBUL: ISTANBUL DESIGN WEEK, OLD GALATA BRIDGE, 2006",
+        "desc": [
+          "Food and its culture have always whetted the designer’s appetite. Created in collaboration with chefs, these two installations weave the dining space together with the food served within it.",
+          "Somata Sala gives modern form to the place of food in Sufi culture and to the rituals of its spiritual world, from prayer to sitting on the floor, from sharing a communal meal to eating with a spoon. +/- Istanbul, inspired by the city’s street food, centres on two opposing ways of preparing and serving: hot dishes over fire, cold dishes on ice. An elliptical serving space built around these two poles lets visitors experience both."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
+      },
+      {
+        "id": 5,
+        "img": "/img/studio-works/work-5/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-5/works-mobile-img.jpg",
+        "alt": "East Meets West",
+        "year": 2003,
+        "tag": "Tea Glass",
+        "title": "East Meets West",
+        "subtitle": "Looks Western, Feels Oriental",
+        "meta": "TURKISH REFORMS PROJECT · 2003 · MOUTH-BLOWN BOROSILICATE GLASS",
+        "desc": [
+          "East Meets West places the tulip profile of the traditional Turkish tea glass inside a geometric outer form. The double wall makes the tea appear to float within the glass.",
+          "The same construction keeps the tea hot for longer and the fingers cool. The ritual of Turkish tea is untouched; the geometry is new."
+        ],
+        "credits": [],
+        "case_link": "armaggan-centerpieces",
+        "category": "Objects & Products"
+      },
+      {
+        "id": 6,
+        "img": "/img/studio-works/work-6/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-6/works-mobile-img.jpg",
+        "alt": "Under Construction",
+        "year": 2018,
+        "tag": "Experimental Furniture & Objects",
+        "title": "Under Construction",
+        "subtitle": "The Aesthetics of the Unfinished",
+        "meta": "IDENTITY EXHIBITION, BARBAR, ISTANBUL · 2018",
+        "desc": [
+          "Identity is in a state of constant construction. What happens when the aesthetics of that state are transferred to objects? Can a half-finished look be designed, in place of the complete appearance we naturally expect from design?",
+          "An unfinished sofa built of brick, a flowerpot resembling a pile of earth, wall lights that recall bare electrical installation: each approaches these questions through an everyday typology."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 7,
+        "img": "/img/studio-works/work-7/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-7/works-mobile-img.jpg",
+        "alt": "Shish Plate",
+        "year": 2004,
+        "tag": "Serving Plate",
+        "title": "Shish Plate",
+        "subtitle": "Form Follows Food",
+        "meta": "TURKISH REFORMS PROJECT · 2004 · CERAMIC",
+        "desc": [
+          "Shish Plate rethinks the Middle Eastern tradition of serving grilled food on skewers. A central holder stands the skewers upright, while the surrounding plate leaves room for sauces and accompaniments.",
+          "Whether meat, vegetables or cheese, the food is raised to the centre of the table, within reach of every guest."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 8,
+        "img": "/img/studio-works/work-8/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-8/works-mobile-img.jpg",
+        "alt": "Big İznik",
+        "year": 2010,
+        "tag": "Illuminated Vases",
+        "title": "Big İznik",
+        "subtitle": "İznik, Beyond Ceramics",
+        "meta": "TURKISH REFORMS PROJECT · 2010 · PAPER, LIGHT, GOLD LEAF",
+        "desc": [
+          "Big İznik pays homage to the ceramics produced in İznik, northwestern Anatolia, in the 16th century. Their vessel forms and decorative motifs are taken far beyond their original scale and material.",
+          "Rendered in paper, light and gold leaf, the blue and gold of İznik no longer sit on a glazed surface but glow from within."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 9,
+        "img": "/img/studio-works/work-9/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-9/works-mobile-img.jpg",
+        "alt": "Perfect Stiletto",
+        "year": 2007,
+        "tag": "Conceptual Footwear",
+        "title": "Perfect Stiletto",
+        "subtitle": "An Invitation to Touch",
+        "meta": "XXX DESIGN / SEX & DESIGN EXHIBITION, ISTANBUL DESIGN WEEK, OLD GALATA BRIDGE · 2007",
+        "desc": [
+          "Perfect Stiletto explores the relationship between the high heel, the body and desire. When the wearer stands, the heel carries her with elegance. When she lies down, it might offer something for a partner’s hands to hold.",
+          "The finger recesses point to this second role. Familiar from bag handles and other objects made to be gripped, they need no explanation."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Personal Accessories"
+      },
+      {
+        "id": 10,
+        "img": "/img/studio-works/work-10/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-10/works-mobile-img.jpg",
+        "alt": "Sade",
+        "year": 2008,
+        "tag": "Espresso and Turkish Coffee Mug",
+        "title": "Sade",
+        "subtitle": "Less Ornament, More Coffee",
+        "meta": "TURKISH REFORMS PROJECT · 2008 · DOUBLE-WALLED GLASS",
+        "desc": [
+          "Sade is designed for both Turkish coffee and espresso. Its double wall keeps the coffee warm and lets the mug be held without a handle.",
+          "Decoration is limited to a few details taken from İznik tile patterns. In Turkish, sade means plain; in coffee culture, it means without sugar. The mug takes both meanings: nothing added, little ornament."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 11,
+        "img": "/img/studio-works/work-11/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-11/works-mobile-img.jpg",
+        "alt": "Sitbag Studio Collection",
+        "year": 2009,
+        "tag": "Experimental Furniture",
+        "title": "Sitbag Studio Collection",
+        "subtitle": "Suitcases with Another Life",
+        "meta": "REINCARNATION PROJECT · 2009 · FOLLOWING THE ORIGINAL SITBAG (2003)",
+        "desc": [
+          "Sitbag Studio Collection turns old suitcases into a family of seating. The seven-piece installation brings the original Sitbag together with new pieces, among them an easy chair, a rocker and a chaise longue.",
+          "The wear stays visible: the luggage is put to new use, not disguised."
+        ],
+        "credits": [],
+        "case_link": "sitbag-studio-collection",
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 12,
+        "img": "/img/studio-works/work-12/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-12/works-mobile-img.jpg",
+        "alt": "Istanbul Alphabet",
+        "year": 2003,
+        "tag": "Decorative Objects",
+        "title": "Istanbul Alphabet",
+        "subtitle": "The City’s Vocabulary",
+        "meta": "TURKISH REFORMS PROJECT · 2003 · CAST CONCRETE",
+        "desc": [
+          "Istanbul Alphabet draws on the city’s architecture, above all the alems (finials) crowning its mosque domes. Four profiles are selected, refined and recomposed into a family of tabletop objects.",
+          "Cast in concrete, the pieces keep slight imperfections against their controlled geometry. Brought down from the skyline to the table, these familiar forms become the letters of a new alphabet for the city."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 13,
+        "img": "/img/studio-works/work-13/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-13/works-mobile-img.jpg",
+        "alt": "Or",
+        "year": 2010,
+        "tag": "Reversible Candleholder and Bud Vase",
+        "title": "Or",
+        "subtitle": "Two Functions, One Form",
+        "meta": "2010 · MOUTH-BLOWN BOROSILICATE GLASS",
+        "desc": [
+          "Or combines a bud vase and a candleholder in a single reversible object, one at each end. One waits while the other is in use.",
+          "A simple turn changes its role. Flowers and candlelight share the same form, never at the same time."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 14,
+        "img": "/img/studio-works/work-14/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-14/works-mobile-img.jpg",
+        "alt": "Fes Cap",
+        "year": 2007,
+        "tag": "Headwear",
+        "title": "Fes Cap",
+        "subtitle": "The Fez Meets the Baseball Cap",
+        "meta": "TURKISH REFORMS PROJECT · 2007 · RED, BLACK, WHITE, PURPLE",
+        "desc": [
+          "In 1925, Türkiye’s Hat Law replaced the fez with the Western hat, one of the defining reforms of the young Republic. A century later, the American baseball cap is everywhere.",
+          "Fes Cap joins the cylindrical crown of the fez to the visor of the baseball cap. The result reads as both and belongs fully to neither."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Personal Accessories"
+      },
+      {
+        "id": 15,
+        "img": "/img/studio-works/work-15/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-15/works-mobile-img.jpg",
+        "alt": "Hadj Bowls",
+        "year": 2006,
+        "tag": "Decorative Tabletop Objects",
+        "title": "Hadj Bowls",
+        "subtitle": "Printed Traditions",
+        "meta": "TURKISH REFORMS PROJECT · 2006 · 3D SCANNING, RAPID PROTOTYPING",
+        "desc": [
+          "Hadj Bowls carries the woven patterns of Middle Eastern prayer caps into a collection of contemporary bowls. Five traditional patterns were 3D-scanned, refined and adapted to the geometry of each vessel.",
+          "The patterns stay recognisable; what changes is how they are made and what they hold. A textile worn on the head becomes a printed vessel for the table."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 16,
+        "img": "/img/studio-works/work-16/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-16/works-mobile-img.jpg",
+        "alt": "Not Goblet",
+        "year": 2010,
+        "tag": "Party Tableware",
+        "title": "Not Goblet",
+        "subtitle": "When a Goblet Becomes a Dish",
+        "meta": "2010 · BOROSILICATE GLASS",
+        "desc": [
+          "Not Goblet takes the martini, champagne, cherry and wine glass and turns them into two-tier serving dishes. The bowl that once held a drink now holds sauce, while the base widens into a shallow plate for food.",
+          "The silhouettes still recall the goblets they came from, now reshaped into forms dedicated to serving food at parties."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Objects & Products"
+      },
+      {
+        "id": 17,
+        "img": "/img/studio-works/work-17/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-17/works-mobile-img.jpg",
+        "alt": "Rahle",
+        "year": 2010,
+        "tag": "Side Tables and Stools",
+        "title": "Rahle",
+        "subtitle": "Traditional Forms, Reflective Surfaces",
+        "meta": "TURKISH REFORMS PROJECT · 2010 · MIRROR-POLISHED CHROME, TRADITIONAL METALWORKING",
+        "desc": [
+          "Rahle draws on two traditional Turkish objects: the folding bookstand and the bath stool. Their characteristic structures are reworked as contemporary side tables and stools.",
+          "In mirror-polished metal, the pieces dissolve into reflections of the room around them. Only their structure recalls where they came from."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Furniture & Accessories"
+      },
+      {
+        "id": 18,
+        "img": "/img/studio-works/work-18/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-18/works-mobile-img.jpg",
+        "alt": "Cliché Collection",
+        "year": 2010,
+        "tag": "Jewellery",
+        "title": "Cliché Collection",
+        "subtitle": "Rethinking the Familiar",
+        "meta": "2010 · GOLD, DIAMONDS, PEARLS",
+        "desc": [
+          "Jewellery is full of clichés: gold, diamonds, pearls and forms repeated over generations. Cliché Collection takes these conventions as its starting point and reduces them to their simplest geometries.",
+          "Instead of avoiding the familiar, the collection works with it. The materials stay precious and conventional; their arrangement does not."
+        ],
+        "credits": [],
+        "case_link": "pasabahce",
+        "category": "Personal Accessories"
+      },
+      {
+        "id": 19,
+        "img": "/img/studio-works/work-19/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-19/works-mobile-img.jpg",
+        "alt": "Morphing Beads",
+        "year": 2010,
+        "tag": "Prayer Beads",
+        "title": "Morphing Beads",
+        "subtitle": "From Cube to Sphere",
+        "meta": "TURKISH REFORMS PROJECT · 2010 · 3D PRINTING",
+        "desc": [
+          "Morphing Beads gives form to the idea of personal transformation through prayer and belief. Along the string, the beads change gradually from a cube, with defined edges, into a sphere, a form without corners.",
+          "Counted bead by bead through the fingers, the change is felt before it is seen."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Personal Accessories"
+      },
+      {
+        "id": 20,
+        "img": "/img/studio-works/work-20/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-20/works-mobile-img.jpg",
+        "alt": "Boğaz",
+        "year": 2005,
+        "tag": "Ring and Pendant",
+        "title": "Boğaz",
+        "subtitle": "Wearing the Geography of Istanbul",
+        "meta": "2005 · 925 STERLING SILVER",
+        "desc": [
+          "Boğaz takes its form from the geography of Istanbul, a city divided and joined by the Bosphorus and the Golden Horn. The ring follows the outlines of the land, leaving the waterways open between its silver surfaces. A companion pendant inverts the relationship, taking the shape of the Bosphorus itself.",
+          "On the ring, the skin becomes the water between two continents."
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Personal Accessories"
+      },
+      {
+        "id": 21,
+        "img": "/img/studio-works/work-21/works-img.jpg",
+        "img_mobile": "/img/studio-works/work-21/works-mobile-img.jpg",
+        "alt": "How Much Transparent",
+        "year": 2010,
+        "tag": "Art Installation",
+        "title": "How Much Transparent",
+        "subtitle": "Between Reflection and Transparency",
+        "meta": "TRANSPARENCY DESIGN EXHIBITION, ÇANAKKALE CITY MUSEUM; ISTANBUL DESIGN WEEK, OLD GALATA BRIDGE · 2010 · GLASS, SILVERING",
+        "desc": [
+          "Three pieces of clear glass are cut in the form of a hand mirror. At the centre of each, an area is silvered to act as a mirror. In the first piece this area is large; in the second and third it grows progressively smaller.",
+          "As the proportions shift, so does the question: do we see ourselves, do we see through to our surroundings, or do they see us?"
+        ],
+        "credits": [],
+        "case_link": null,
+        "category": "Spaces & Installations"
       }
     ],
     "case_studies": [

@@ -1,5 +1,5 @@
 <script>
-     import { NOMAD_MILESTONES, THINKER, DESIGNER_WORKS, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS } from '../constans/routePaths.svelte';
+     import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS } from '../constans/routePaths.svelte';
      import {onDestroy, onMount} from "svelte";
      let isMobile;
 
@@ -75,8 +75,9 @@
      {:else}
           <div class="footer-container safe-area">
                <div class="footer-link-block">
-                    <a class="link-head-item" href={DESIGNER_WORKS}>The Designer</a>
-                    <a href={DESIGNER_WORKS}>Works</a>
+                    <a class="link-head-item" href={DESIGNER_COMMISSIONED}>The Designer</a>
+                    <a href={DESIGNER_COMMISSIONED}>Commissioned Works</a>
+                    <a href={DESIGNER_STUDIO}>Studio Works</a>
                     <a href={CASE_STUDIES}>Case Studies</a>
                     
                </div>

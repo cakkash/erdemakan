@@ -871,11 +871,27 @@ template {
   line-height: 48px;
   margin: 0 0 8px;
 }
+.works-list-root .works-list-block .text-item .tag-item {
+  display: block;
+  font-size: 14px;
+  line-height: 17px;
+  color: #AAAAAA;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.works-list-root .works-list-block .text-item .subtitle-item {
+  display: block;
+  font-size: 18px;
+  line-height: 24px;
+  font-style: italic;
+  margin: 0 0 8px;
+}
 .works-list-root .works-list-block .text-item .year-item {
   display: block;
   font-size: 14px;
   line-height: 17px;
   color: #AAAAAA;
+  text-transform: uppercase;
   margin: 0 0 16px;
 }
 .works-list-root .works-list-block .text-item p {
@@ -886,6 +902,33 @@ template {
 }
 .works-list-root .works-list-block .text-item p:last-child {
   margin: 0;
+}
+.works-list-root .works-list-block .text-item .credit-block {
+  margin: 0 0 24px;
+}
+.works-list-root .works-list-block .text-item .credit-block:last-child {
+  margin: 0;
+}
+.works-list-root .works-list-block .text-item .credit-item {
+  font-size: 14px;
+  line-height: 20px;
+  color: #000;
+}
+.works-list-root .works-list-block .text-item .credit-item + .credit-item {
+  margin-top: 4px;
+}
+.works-list-root .works-list-block .text-item .credit-item strong {
+  font-family: "HelveticaNeue-Bold", Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.works-list-root .works-list-block .text-item .view-case-link {
+  display: inline-block;
+  color: #000;
+  font-size: 14px;
+  line-height: 14px;
+}
+.works-list-root .works-list-block .text-item .view-case-link svg {
+  margin: 4px 6px 3px 0;
 }
 
 .img-item {
@@ -1795,6 +1838,10 @@ template {
   .works-list-root .works-list-block .text-item h2 {
     font-size: 28px;
     line-height: 38px;
+  }
+  .works-list-root .works-list-block .text-item .subtitle-item {
+    font-size: 16px;
+    line-height: 22px;
   }
   .works-list-root .works-list-block .text-item p {
     font-size: 16px;

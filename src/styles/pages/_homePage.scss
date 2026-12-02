@@ -566,11 +566,27 @@
                 line-height: 48px;
                 margin: 0 0 8px;
             }
+            .tag-item{
+                display: block;
+                font-size: 14px;
+                line-height: 17px;
+                color: #AAAAAA;
+                text-transform: uppercase;
+                margin: 0 0 12px;
+            }
+            .subtitle-item{
+                display: block;
+                font-size: 18px;
+                line-height: 24px;
+                font-style: italic;
+                margin: 0 0 8px;
+            }
             .year-item{
                 display: block;
                 font-size: 14px;
                 line-height: 17px;
                 color: #AAAAAA;
+                text-transform: uppercase;
                 margin: 0 0 16px;
             }
             p{
@@ -580,6 +596,33 @@
                 font-family: "HelveticaNeue-Light",Arial, Helvetica, sans-serif;
                 &:last-child{
                     margin: 0;
+                }
+            }
+            .credit-block{
+                margin: 0 0 24px;
+                &:last-child{
+                    margin: 0;
+                }
+            }
+            .credit-item{
+                font-size: 14px;
+                line-height: 20px;
+                color: #000;
+                & + .credit-item{
+                    margin-top: 4px;
+                }
+                strong{
+                    font-family: "HelveticaNeue-Bold", Arial, Helvetica, sans-serif;
+                    font-weight: normal;
+                }
+            }
+            .view-case-link{
+                display: inline-block;
+                color: #000;
+                font-size: 14px;
+                line-height: 14px;
+                svg{
+                    margin: 4px 6px 3px 0;
                 }
             }
         }

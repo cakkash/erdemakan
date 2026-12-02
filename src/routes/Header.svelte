@@ -1,6 +1,6 @@
 <script>
 	import { page } from '$app/stores';
-	import { NOMAD_MILESTONES, THINKER, DESIGNER_WORKS, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS } from '../constans/routePaths.svelte';
+	import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS } from '../constans/routePaths.svelte';
 	import {onDestroy, onMount} from "svelte";
     let isMobile;
 	let isDesignerToggle = false;
@@ -129,7 +129,7 @@
 						</svg> -->
 					</div>
 					{:else}
-					<a  href={DESIGNER_WORKS} class={`${$page.url.pathname === DESIGNER_WORKS || 
+					<a  href={DESIGNER_COMMISSIONED} class={`${$page.url.pathname === DESIGNER_COMMISSIONED || $page.url.pathname === DESIGNER_STUDIO || 
 						$page.url.pathname === CASE_DETAIL || 
 						$page.url.pathname === CASE_STUDIES ? "active" : ""}`}>
 						The Designer 
@@ -140,7 +140,8 @@
 					{/if}
 
 					<ul class="open-link-menu-block">
-						<li><a on:click={closeMenu} class={`${$page.url.pathname === DESIGNER_WORKS  ? "active" : ""}`} href={DESIGNER_WORKS}>Works</a></li>
+						<li><a on:click={closeMenu} class={`${$page.url.pathname === DESIGNER_COMMISSIONED ? "active" : ""}`} href={DESIGNER_COMMISSIONED}>Commissioned Works</a></li>
+						<li><a on:click={closeMenu} class={`${$page.url.pathname === DESIGNER_STUDIO ? "active" : ""}`} href={DESIGNER_STUDIO}>Studio Works</a></li>
 						<li><a on:click={closeMenu} class={`${$page.url.pathname === CASE_STUDIES ? "active" : ""}`} href={CASE_STUDIES}>Case Studies</a></li>
 					</ul>
 

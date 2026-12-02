@@ -5,7 +5,8 @@
     export const NOMAD_MILESTONES = `${NOMAD}/milestones`
     export const NOMAD_EXHIBITIONS = `${NOMAD}/exhibitions`
     export const DESIGNER = '/designer'
-    export const DESIGNER_WORKS = `${DESIGNER}/works`
+    export const DESIGNER_COMMISSIONED = `${DESIGNER}/commissioned-works`
+    export const DESIGNER_STUDIO = `${DESIGNER}/studio-works`
     export const CONTACT = '/contact'
     export const HOMEPAGE = '/'
     export const CASE_STUDIES = `${DESIGNER}/case-studies`
