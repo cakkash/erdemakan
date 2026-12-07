@@ -431,7 +431,7 @@
      padding: 24px 0;
      width: 100%;
      background-color: #FFFFFF;
-     z-index: 1;
+     z-index: 10;
      .filter-menu-container{
         display: flex;
         flex-direction: column;
@@ -545,6 +545,8 @@
         }
         .img-item{
             // case studies görselleriyle aynı kutu: 664x480
+            // isolation: lazy-load placeholder'ının z-index'i (22) filtre menüsünün üstüne çıkmasın
+            isolation: isolate;
             width: 664px;
             max-width: 100%;
             min-width: 0;

@@ -749,7 +749,7 @@ template {
   padding: 24px 0;
   width: 100%;
   background-color: #FFFFFF;
-  z-index: 1;
+  z-index: 10;
 }
 .designer-root .open-filter-menu-wrapper .filter-menu-container {
   display: flex;
@@ -849,6 +849,7 @@ template {
   border: none;
 }
 .works-list-root .works-list-block .img-item {
+  isolation: isolate;
   width: 664px;
   max-width: 100%;
   min-width: 0;
