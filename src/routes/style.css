@@ -789,6 +789,14 @@ template {
   max-width: 1568px;
   padding: 0 64px 61px;
 }
+.case-studies-intro {
+  padding: 48px 0;
+}
+.case-studies-intro p {
+  font-size: 18px;
+  line-height: 24px;
+  margin: 0;
+}
 .case-studies-root .case-studies-block {
   display: flex;
   align-items: flex-start;
@@ -1816,7 +1824,7 @@ template {
     font-size: 16px;
     line-height: 22px;
   }
-  .curated-intro p {
+  .curated-intro p, .case-studies-intro p {
     font-size: 16px;
     line-height: 22px;
   }
@@ -2266,6 +2274,9 @@ template {
   }
   .case-studies-root .case-studies-block {
     padding: 48px 0;
+  }
+  .case-studies-intro {
+    padding: 42px 0 32px;
   }
   .case-studies-root .case-studies-block .text-item {
     width: 100%;
