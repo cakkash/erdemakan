@@ -5,6 +5,7 @@
   import {onMount} from "svelte"
   import { lazyImage } from "../../helper";
   export let case_studies
+  export let case_studies_intro = null
  
   onMount(()=>{
         lazyImage()
@@ -15,6 +16,11 @@
 </svelte:head>
 
 
+     {#if case_studies_intro}
+     <div class="case-studies-intro">
+        <p>{case_studies_intro}</p>
+     </div>
+     {/if}
      <div class="case-studies-container">
         {#each case_studies as item}
         <div class="case-studies-block">
