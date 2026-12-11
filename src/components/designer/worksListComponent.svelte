@@ -1,19 +1,13 @@
 <script>
-  import WorksListImgComponent from "./worksListImgComponent.svelte"
-  import {onMount} from "svelte"
-  import { lazyImage } from "../../helper";
+  import WorksSliderComponent from "./worksSliderComponent.svelte"
   import { CASE_DETAIL } from "../../constans/routePaths.svelte";
   export let works
-
-  onMount(()=>{
-        lazyImage()
-    })
 </script>
 
 <div class="works-list-wrapper safe-area">
     {#each works as item (item.id)}
         <div class="works-list-block">
-            <WorksListImgComponent item={item}/>
+            <WorksSliderComponent item={item}/>
             <div class="text-item">
                 {#if item.tag}<span class="tag-item">{item.tag}</span>{/if}
                 <h2>{item.title}</h2>

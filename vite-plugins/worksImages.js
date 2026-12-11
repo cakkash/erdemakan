@@ -16,30 +16,60 @@ const RESOLVED_ID = '\0' + VIRTUAL_ID;
 const SECTIONS = ['commissioned-works', 'studio-works'];
 const MAX_IMAGES = 5;
 
-const desktopName = (n) => (n === 1 ? 'works-img.jpg' : `works-img-${n}.jpg`);
-const mobileName = (n) => (n === 1 ? 'works-mobile-img.jpg' : `works-mobile-img-${n}.jpg`);
+const stem = (n) => (n === 1 ? 'works-img' : `works-img-${n}`);
+const mobileStem = (n) => (n === 1 ? 'works-mobile-img' : `works-mobile-img-${n}`);
+
+// Gerçek bir dosya mı? (klasör, boş dosya veya yanlışlıkla klasör olarak oluşmuş "xxx.jpg" sayılmaz)
+function isRealFile(file, issues) {
+	if (!fs.existsSync(file)) return false;
+	const stat = fs.statSync(file);
+	if (stat.isDirectory()) {
+		issues.push(`${path.basename(file)} bir KLASÖR, görsel dosyası değil (${file})`);
+		return false;
+	}
+	return stat.isFile() && stat.size > 0;
+}
 
 function scan(root) {
 	const result = {};
 	const warnings = [];
+	const info = [];
 	for (const section of SECTIONS) {
 		const dir = path.join(root, 'static', 'img', section);
 		if (!fs.existsSync(dir)) continue;
 		for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
 			if (!entry.isDirectory()) continue;
 			const folder = path.join(dir, entry.name);
+			const label = `${section}/${entry.name}`;
 			const found = [];
 			for (let n = 1; n <= MAX_IMAGES; n++) {
-				if (!fs.existsSync(path.join(folder, desktopName(n)))) continue;
+				const issues = [];
+				// jpg veya webp'den biri gerçek dosya olarak varsa görsel var sayılır
+				const hasDesktop =
+					isRealFile(path.join(folder, `${stem(n)}.jpg`), issues) ||
+					isRealFile(path.join(folder, `${stem(n)}.webp`), issues);
+				issues.forEach((i) => warnings.push(`${label}: ${i}`));
+				if (!hasDesktop) continue;
 				found.push(n);
-				if (!fs.existsSync(path.join(folder, mobileName(n)))) {
-					warnings.push(`${section}/${entry.name}: ${mobileName(n)} bulunamadı`);
+				const mIssues = [];
+				const hasMobile =
+					isRealFile(path.join(folder, `${mobileStem(n)}.jpg`), mIssues) ||
+					isRealFile(path.join(folder, `${mobileStem(n)}.webp`), mIssues);
+				mIssues.forEach((i) => warnings.push(`${label}: ${i}`));
+				if (!hasMobile) warnings.push(`${label}: ${mobileStem(n)}.jpg/.webp bulunamadı`);
+			}
+			// _2x / _3x varyantlarında klasör hatası var mı?
+			for (const f of fs.readdirSync(folder, { withFileTypes: true })) {
+				if (f.isDirectory() && /\.(jpg|jpeg|webp|png)$/i.test(f.name)) {
+					const msg = `${label}: ${f.name} bir KLASÖR, görsel dosyası değil`;
+					if (!warnings.includes(msg)) warnings.push(msg);
 				}
 			}
 			result[`/img/${section}/${entry.name}`] = found;
+			if (found.length) info.push(`${label}: ${found.length} görsel (${found.join(', ')})`);
 		}
 	}
-	return { result, warnings };
+	return { result, warnings, info };
 }
 
 export default function worksImages() {
@@ -54,7 +84,8 @@ export default function worksImages() {
 		},
 		load(id) {
 			if (id !== RESOLVED_ID) return;
-			const { result, warnings } = scan(root);
+			const { result, warnings, info } = scan(root);
+			for (const i of info) console.log(`[works-images] ${i}`);
 			for (const w of warnings) this.warn(`[works-images] ${w}`);
 			return `export default ${JSON.stringify(result)};`;
 		},
