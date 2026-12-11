@@ -29,6 +29,21 @@
         reached = Math.max(reached, index)
     }
 
+    // Görselin yüklendiğini takip eder. Sayfa sunucudan hazır geldiği için görsel,
+    // Svelte devreye girmeden önce yüklenmiş olabilir; bu yüzden "complete" durumuna da bakılır.
+    const track = (node, i) => {
+        const done = () => { loaded[i] = true }
+        if (node.complete) done()
+        node.addEventListener("load", done)
+        node.addEventListener("error", done)
+        return {
+            destroy() {
+                node.removeEventListener("load", done)
+                node.removeEventListener("error", done)
+            }
+        }
+    }
+
     // dokunmatik kaydırma
     let startX = null
     let startY = null
@@ -58,8 +73,7 @@
                         <img
                             src={slide.img}
                             alt={item.alt}
-                            on:load={() => (loaded[i] = true)}
-                            on:error={() => (loaded[i] = true)}
+                            use:track={i}
                         />
                     {/if}
                 </picture>
