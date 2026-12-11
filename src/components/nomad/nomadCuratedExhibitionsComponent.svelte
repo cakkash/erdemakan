@@ -2,6 +2,7 @@
     import NomadImgComponent from "../nomad/nomadImgComponent.svelte"
     import {onMount} from "svelte"
     import { lazyImage } from "../../helper";
+    import { CASE_DETAIL } from "../../constans/routePaths.svelte";
     export let curatedExhibitionsData
     export let curatedExhibitionsIntro = null
 
@@ -14,7 +15,9 @@
     {#if curatedExhibitionsIntro}
     <div class="curated-intro">
         {#if curatedExhibitionsIntro.text}
-            <p>{curatedExhibitionsIntro.text}</p>
+            {#each [].concat(curatedExhibitionsIntro.text) as paragraph}
+                <p>{paragraph}</p>
+            {/each}
         {/if}
         {#if curatedExhibitionsIntro.note}
             <p class="curated-note">{curatedExhibitionsIntro.note}</p>
@@ -38,6 +41,14 @@
             {/if}
             {#if item.description}
                 <p>{item.description}</p>
+            {/if}
+            {#if item.case_link}
+                <a class="view-case-link" href={CASE_DETAIL.replace(":detail", item.case_link)}>
+                    <svg width="34" height="2" viewBox="0 0 34 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="34" height="2" fill="black"/>
+                    </svg>
+                    view case
+                </a>
             {/if}
             {#if item.details}
                 {#each item.details as detail}

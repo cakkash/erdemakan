@@ -12,7 +12,7 @@
         "year": "2026",
         "title": "Big Soft",
         "subtitle": "The Sculptural Nature of Softness",
-        "description": "What happens to softness when it outgrows the body? Comfort is usually measured against our own scale: a cushion for the back, a seat for the hips. Big Soft sets that measure aside and asks six designers to treat softness as a sculptural quality rather than a service. In foam, textile, glass, wood and metal, their oversized objects swell, fold, embrace or seem to melt. Some call for touch; others only look soft. Comfort becomes something to enter and move around, not simply to sit on.",
+        "description": "In Big Soft, softness outgrows the scale of the body. Comfort is normally measured against our own proportions; here six designers set that measure aside and treat softness as a sculptural quality rather than a service. In foam, textile, glass, wood and metal, their oversized objects swell, fold, embrace or seem to melt. Some ask to be touched; others unsettle what we expect softness to look and feel like. Comfort becomes something to enter and move around, not simply to sit on.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -59,7 +59,7 @@
         "year": "2025",
         "title": "Masterful",
         "subtitle": "A Dialogue on Sitting, Thinking and Making",
-        "description": "A chair is rarely used for sitting alone: we rest, read, think and work in it. Masterful sets out to understand these ordinary rituals by pairing six designers with three furniture manufacturers. Each designer composes a setting of a seat, a side table and a light, approaching furniture as a fragment of daily life rather than a standalone product. Six interiors answer the same brief in six ways, revealing how comfort, material and craftsmanship are weighed by a particular mind and made real by a particular maker.",
+        "description": "Six designers, three manufacturers and one brief: a seat, a side table and a light. Masterful uses this simple setting to study the rituals of sitting, where resting, reading, thinking and working overlap in a single chair. Each installation is a fragment of daily life rather than a standalone product. Six distinct answers emerge, showing how comfort, material and craftsmanship are weighed differently by each designer and made real by each maker.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -105,7 +105,7 @@
         "year": "2021",
         "title": "Light Path",
         "subtitle": "Light, Colour and Perception",
-        "description": "Light determines how we see colour, form and space, yet in the city it is mostly taken for granted. Light Path gives this condition a public stage. Fourteen women from art, design and architecture create eleven installations along İstiklal Avenue, moving between illumination and darkness from Gezi Park to Galataport. Staged within the Beyoğlu Cultural Route Festival, the works also carry a civic question: how do coexistence, difference and tolerance become visible in shared space? The avenue turns into a route of encounters with light.",
+        "description": "Along İstiklal Avenue, from Gezi Park to Galataport, fourteen women from art, design and architecture create eleven light installations. Light Path takes light out of its functional role and makes it the subject: moving between illumination and darkness, the works show how it alters our perception of colour, form and space. Staged within the Beyoğlu Cultural Route Festival, the installations also carry a civic question: how do coexistence, difference and tolerance become visible in shared space?",
         "details": [
           {
             "label": "Dates & Venues",
@@ -152,7 +152,7 @@
         "year": "2016",
         "title": "From Craft to Design",
         "subtitle": "Reinterpreting Traditional Craftsmanship",
-        "description": "Traditional crafts live on in the hands of a few masters, often without a contemporary language to carry them forward. From Craft to Design tests what a new kind of encounter can offer. Five artists and designers enter the workshops of four master craftspeople working in hammered copper, wood, glass, bone and mother-of-pearl. Neither side leads alone: the designer’s idea is reshaped by the maker’s knowledge, and the technique by an unfamiliar brief. The resulting objects propose a future for these skills built on collaboration rather than nostalgia.",
+        "description": "Five artists and designers step into the workshops of four master craftspeople, where copper is hammered, wood shaped, glass formed, and bone and mother-of-pearl worked by hand. From Craft to Design looks for a contemporary language for these centuries-old skills. Neither side leads alone: the designer’s idea is reshaped by the maker’s knowledge, and the technique by an unfamiliar brief. The resulting objects propose a future for traditional craft built on collaboration rather than nostalgia.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -207,10 +207,51 @@
         ]
       },
       {
+        "year": "2016",
+        "title": "Good Time Bath Time",
+        "subtitle": "Design Research on Bathing and Wellbeing",
+        "description": "Good Time Bath Time began without a brief. In 2015, designers from different cultural and professional backgrounds met for a five-day workshop on bathing, wellbeing and the rituals of feeling good, with no product category or commercial goal in view. Only at the end came a single question: what would your ideal bathroom be? In each answer, one element took the lead: the surfaces around the body, the rituals of care, the bathtub itself. Developed into full-scale prototypes, the proposals share one fictional bathroom, coherent as an exhibition yet deliberately contradictory as a space. Several of the ideas later fed into VitrA’s Plural collection.",
+        "details": [
+          {
+            "label": "Dates & Venues",
+            "values": [
+              "April 2016 | Milan Design Week, Milan"
+            ]
+          },
+          {
+            "label": "Organised by",
+            "values": [
+              "VitrA"
+            ]
+          }
+        ],
+        "imgList": [
+          {
+            "id": 1,
+            "img": "/img/curated-exhibitions/exhibition-5/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-1.jpg",
+            "alt": "Good Time Bath Time 1"
+          },
+          {
+            "id": 2,
+            "img": "/img/curated-exhibitions/exhibition-5/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-2.jpg",
+            "alt": "Good Time Bath Time 2"
+          },
+          {
+            "id": 3,
+            "img": "/img/curated-exhibitions/exhibition-5/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-3.jpg",
+            "alt": "Good Time Bath Time 3"
+          }
+        ],
+        "case_link": "case-study-7"
+      },
+      {
         "year": "2014",
         "title": "Idea Casting",
         "subtitle": "The Art of Pure Aesthetics",
-        "description": "What remains of design when function and technology are removed? Idea Casting poses this question to fifteen designers and artists, freeing them from briefs, users and production constraints. Each translates a personal thought or preoccupation of the moment into a sculptural object, cast in bronze through a traditional technique. An ancient process lends permanence to something fleeting. Fifteen ideas take form with no purpose other than to be looked at, revealing what each participant reaches for when nothing is required of the object.",
+        "description": "What remains of design when an object is freed from market competition, the demands of production technology and functional expectations, the constraints every industrial product must answer to? Idea Casting poses this question to fifteen designers and artists. Each translates a personal thought or preoccupation of the moment into a sculptural object, cast in bronze through a traditional technique. Fifteen ideas take permanent form with no purpose other than to be looked at, revealing what each participant reaches for when nothing is required of the object.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -240,20 +281,20 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-5/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-6/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-1.jpg",
             "alt": "Idea Casting 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-5/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-6/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-2.jpg",
             "alt": "Idea Casting 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-5/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-5/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-6/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-3.jpg",
             "alt": "Idea Casting 3"
           }
         ]
@@ -262,7 +303,7 @@
         "year": "2011",
         "title": "Nature of Design",
         "subtitle": "Learning from the Natural World",
-        "description": "Nature is design’s oldest reference, yet designers draw on it in very different ways. Created for Addresistanbul’s fifth anniversary, Nature of Design places furniture, lighting and household objects side by side to map these approaches. Some works echo the curves, patterns and textures of the natural world; others build on its materials, structures or underlying principles. Read as a whole, the selection presents observation as a design method: close looking that leads to new forms, functions and ways of making.",
+        "description": "In how many ways can design learn from nature? Created for Addresistanbul’s fifth anniversary, Nature of Design places furniture, lighting and household objects side by side to map the answers. Some works echo the curves, patterns and textures of the natural world; others build on its materials, structures or underlying principles. Read as a whole, the selection presents observation as a design method: close looking that leads to new forms, functions and ways of making.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -292,20 +333,20 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-6/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-7/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-1.jpg",
             "alt": "Nature of Design 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-6/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-7/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-2.jpg",
             "alt": "Nature of Design 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-6/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-6/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-7/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-3.jpg",
             "alt": "Nature of Design 3"
           }
         ]
@@ -314,7 +355,7 @@
         "year": "2010",
         "title": "Morphing Archetypes",
         "subtitle": "An Experiment in Collective Creativity",
-        "description": "Design is usually credited to a single author. Morphing Archetypes asks what happens when authorship is shared. Seven designers each begin with a familiar archetype, from a chair to a vase, then pass their drawings on, each altering what the previous one left behind. Like a visual game of Chinese whispers, seven objects travel through seven hands. Presented as a 3D animation, the exhibition traces how an idea mutates as it moves between minds, and how much of the original survives the journey.",
+        "description": "Morphing Archetypes is the first outcome of Cooperative Project, a collective founded by seven designers to research cooperation in creative processes. It treats design as a relay rather than the work of a single author. Each member begins with a common archetype, from a chair to a vase, then passes the drawing on, each designer altering what the previous one left behind. Like a visual game of Chinese whispers, seven objects travel through seven hands. Presented as a 3D animation, the exhibition traces how an idea mutates as it moves between minds, and how much of the original survives the journey.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -330,7 +371,7 @@
             ]
           },
           {
-            "label": "Project Management",
+            "label": "Directed by",
             "values": [
               "Erdem Akan, Hakan Gencol"
             ]
@@ -351,20 +392,20 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-7/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-8/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-1.jpg",
             "alt": "Morphing Archetypes 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-7/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-8/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-2.jpg",
             "alt": "Morphing Archetypes 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-7/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-7/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-8/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-3.jpg",
             "alt": "Morphing Archetypes 3"
           }
         ]
@@ -373,7 +414,7 @@
         "year": "2009",
         "title": "OOPS!",
         "subtitle": "The Other Side of Design",
-        "description": "Design history is written through finished products; the ideas that fail rarely come into view. OOPS! turns to that hidden archive. It brings unrealised projects by Turkish designers into public view, each abandoned or interrupted by technical obstacles, financial limits or simple circumstance. Shown side by side, these works become evidence of how design actually happens: through trial, compromise and chance as much as intention. Failure is treated not as an embarrassment, but as a body of knowledge worth sharing.",
+        "description": "OOPS! is an exhibition of unfinished business. It brings unrealised projects by Turkish designers into public view, each abandoned or interrupted by technical obstacles, financial limits or simple circumstance. Design history is written through finished products; these works show the other side, where design happens through trial, compromise and chance as much as intention. Failure is treated not as an embarrassment, but as a body of knowledge worth sharing.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -390,27 +431,27 @@
           {
             "label": "Sponsors",
             "values": [
-              "Istanbul Design Week, Elle Decor"
+              "Istanbul Design Weekend, Elle Decor"
             ]
           }
         ],
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-8/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-9/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-1.jpg",
             "alt": "OOPS! 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-8/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-9/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-2.jpg",
             "alt": "OOPS! 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-8/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-8/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-9/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-3.jpg",
             "alt": "OOPS! 3"
           }
         ]
@@ -419,7 +460,7 @@
         "year": "2008",
         "title": "Dream Mugs",
         "subtitle": "Rethinking an Everyday Object",
-        "description": "The coffee mug is one of the most personal objects we use, held every day and rarely noticed. Commissioned for Starbucks Türkiye’s fifth anniversary, Dream Mugs challenges designers and artists to look at it again, beyond its conventional form and function. Each response approaches the mug from a different angle: its daily routine, its shared moments, its shape. The collection measures how much character, humour and invention a single familiar form can hold.",
+        "description": "Commissioned for Starbucks Türkiye’s fifth anniversary, the project pairs a limited-edition anniversary mug designed by Erdem Akan with Dream Mugs, an exhibition that takes the most ordinary of objects as its starting point. The coffee mug is held every day and rarely noticed; designers and artists are challenged to look at it again, beyond its conventional form and function. Each response approaches it from a different angle: its routine, its shared moments, its shape. The collection measures how much character, humour and invention a single humble form can hold.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -443,20 +484,20 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-9/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-10/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-1.jpg",
             "alt": "Dream Mugs 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-9/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-10/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-2.jpg",
             "alt": "Dream Mugs 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-9/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-9/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-10/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-3.jpg",
             "alt": "Dream Mugs 3"
           }
         ]
@@ -465,18 +506,19 @@
         "year": "2007",
         "title": "XXX-Design",
         "subtitle": "Sex as a Subject of Design",
-        "description": "Sex runs through much of material culture, yet design seldom addresses it openly. XXX-Design takes the subject out of the private sphere and onto Istanbul’s historic Galata Bridge. Designers and artists approach intimacy, desire and social taboo with humour, curiosity and provocation, through objects, images and associations. The public setting is part of the statement: the exhibition tests how far design can open a conversation that society usually keeps behind closed doors.",
+        "description": "XXX-Design puts sex on Istanbul’s historic Galata Bridge. At once ordinary and shocking, the subject is full of contradictions, and all the more charged in a country where social taboos run high. Designers and artists approach intimacy, desire and taboo with humour, curiosity and provocation, through objects, images and associations. The public setting is part of the statement: the exhibition tests how far design can open a conversation that society keeps behind closed doors.",
         "details": [
           {
             "label": "Dates & Venues",
             "values": [
-              "4–10 September 2007 | Old Galata Bridge, Istanbul"
+              "4–10 September 2007 | Old Galata Bridge, Istanbul",
+              "Istanbul Design Week"
             ]
           },
           {
             "label": "Designers",
             "values": [
-              "Ahmet Başar, Ayşe Küçük, Aziz Sarıyer, Beste Miray Doğan, Birsen Canbaz, Bora Akçay, Çiğdem Kaya, Devran Mursaloğlu, Elif Tanrıbilir, Emine Turan, Erdem Akan, Evrim Kavcar, Faruk Akın, Gamze Güven, Gaye Kalavlı, Günnur Özsoy, Hatice Çoban, Koray Özgen, Kunter Şekercioğlu, Murat Armağan, Oya Şenocak Akman, Sadi Tekin, Sedef Haydaroğlu, Taner Şekercioğlu, Tanju Özelgin, UB Studio, Yankı Göktepe, Yılmaz Zenger, Yonca Akçay"
+              "Ahmet Başar, Ayşe Küçük, Aziz Sarıyer, Beste Miray Doğan, Birsen Canbaz, Bora Akçay, Çiğdem Kaya & Evrim Kavcar, Devran Mursaloğlu, Elif Tanrıbilir, Emine Turan, Erdem Akan, Faruk Akın, Gamze Güven, Gaye Kalavlı, Günnur Özsoy, Hatice Çoban & Murat Armağan, Koray Özgen, Kunter Şekercioğlu, Oya Şenocak Akman, Sadi Tekin, Sedef Haydaroğlu, Taner Şekercioğlu, Tanju Özelgin, U:B Studio, Yankı Göktepe, Yılmaz Zenger, Yonca Akçay"
             ]
           },
           {
@@ -489,21 +531,67 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-10/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-11/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-1.jpg",
             "alt": "XXX-Design 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-10/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-11/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-2.jpg",
             "alt": "XXX-Design 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-10/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-10/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-11/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-3.jpg",
             "alt": "XXX-Design 3"
+          }
+        ]
+      },
+      {
+        "year": "2007",
+        "title": "Notikea",
+        "subtitle": "When Material Forgets Its Origin",
+        "description": "Protest against consumer society, design as play, or sustainable method: Notikea accepts all three readings. Ten designers take IKEA products as raw material and turn them into something else. Whatever the motive, one outcome holds: the new object no longer belongs to the product it came from. As the title declares, what emerges is not IKEA, but a design in its own right.",
+        "details": [
+          {
+            "label": "Dates & Venues",
+            "values": [
+              "April 2007 | Piramid Art Gallery, Istanbul"
+            ]
+          },
+          {
+            "label": "Designers",
+            "values": [
+              "Ali Bakova, Ali Cindoruk, Erdem Akan, Gabriele Haag, İmevi, Kunter Şekercioğlu, Sadi Tekin, Sedef Haydaroğlu, Taner Şekercioğlu, Turgut Çırpanlı"
+            ]
+          },
+          {
+            "label": "Sponsor",
+            "values": [
+              "Piramid"
+            ]
+          }
+        ],
+        "imgList": [
+          {
+            "id": 1,
+            "img": "/img/curated-exhibitions/exhibition-12/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-1.jpg",
+            "alt": "Notikea 1"
+          },
+          {
+            "id": 2,
+            "img": "/img/curated-exhibitions/exhibition-12/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-2.jpg",
+            "alt": "Notikea 2"
+          },
+          {
+            "id": 3,
+            "img": "/img/curated-exhibitions/exhibition-12/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-3.jpg",
+            "alt": "Notikea 3"
           }
         ]
       },
@@ -511,7 +599,7 @@
         "year": "2005",
         "title": "abç",
         "subtitle": "An Alphabet for Turkish Design",
-        "description": "Can contemporary design build its own vocabulary from the visual culture of Türkiye? abç assembles designers working across furniture, objects, graphics, photography and performance to reinterpret familiar forms, from tea glasses to architectural details. The title condenses the ambition: the universal abc becomes the Turkish abç through a single cedilla beneath the c. A small typographic gesture stands for a larger aim, to speak a universal design language with a local accent.",
+        "description": "abç starts from a single typographic mark. The universal abc becomes the Turkish abç through the cedilla beneath the c, a small gesture that stands for the exhibition’s aim: to build a contemporary design vocabulary from the visual culture of Türkiye and speak a universal language with a local accent. Designers working across furniture, objects, graphics, photography and performance reinterpret familiar forms, from tea glasses to architectural details.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -547,20 +635,20 @@
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-11/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-13/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-13/curated-mobile-img-1.jpg",
             "alt": "abç 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-11/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-13/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-13/curated-mobile-img-2.jpg",
             "alt": "abç 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-11/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-11/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-13/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-13/curated-mobile-img-3.jpg",
             "alt": "abç 3"
           }
         ]
@@ -569,7 +657,7 @@
         "year": "2005",
         "title": "Design & Recycle",
         "subtitle": "New Possibilities for Discarded Materials",
-        "description": "What a culture throws away says as much about it as what it keeps. Design & Recycle sets out to reconsider the value of discarded materials. Thirty-four artists and designers present 35 projects: glass, plastic, paper and packaging waste reworked into everyday objects, alongside conceptual pieces that question the consumer habits producing that waste in the first place. Familiar materials take on new forms and functions, unsettling assumptions about what is worthless and what deserves a second life.",
+        "description": "Glass, plastic, paper and packaging waste are the raw materials of Design & Recycle. Twenty-four designers and artists rework them into everyday objects, alongside conceptual pieces that question the consumer habits producing that waste in the first place. What a culture throws away says as much about it as what it keeps; here, familiar materials take on new forms and functions, unsettling assumptions about what is worthless and what deserves a second life.",
         "details": [
           {
             "label": "Dates & Venues",
@@ -580,7 +668,7 @@
           {
             "label": "Designers & Artists",
             "values": [
-              "Balım Gürel, Birsen Canbaz, Cam Ocağı, Ceyden Şan, Dani Benreytan & Betsy Kohen, Denizhan Özer, Eralp Akyol, Esma Paçal Turam, Eşik Dizayn, Faruk Akın, Fikir Küpü, Gaye Kalavlı, Jülide Arslan, Ka-BUM!, maybedesign, metlu, Murad Babadağ, Nilay Bektaş, Sabahattin Emir, Şeref Erol, Şule Koç & Zeynep Balaban, u studio, Yonca Akçay, Zeynep Balaban"
+              "Balım Gürel, Birsen Canbaz, Cam Ocağı, Ceyden Şan, Dani Benreytan & Betsy Kohen, Denizhan Özer, Eralp Akyol, Erdem Akan, Esma Paçal Turam, Eşik Dizayn, Faruk Akın, Fikir Küpü, Gaye Kalavlı, Jülide Arslan, Ka-BUM!, metlu, Murad Babadağ, Nilay Bektaş, Sabahattin Emir, Sefer Erol, Şule Koç, U:B Studio, Yonca Akçay, Zeynep Balaban"
             ]
           },
           {
@@ -598,27 +686,27 @@
           {
             "label": "Sponsors",
             "values": [
-              "ÇEVKO, WWF, Efes Pilsen, Coca-Cola"
+              "ÇEVKO, WWF, Kavaklıdere, Efes Pilsen, Coca-Cola"
             ]
           }
         ],
         "imgList": [
           {
             "id": 1,
-            "img": "/img/curated-exhibitions/exhibition-12/curated-img-1.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-1.jpg",
+            "img": "/img/curated-exhibitions/exhibition-14/curated-img-1.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-14/curated-mobile-img-1.jpg",
             "alt": "Design & Recycle 1"
           },
           {
             "id": 2,
-            "img": "/img/curated-exhibitions/exhibition-12/curated-img-2.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-2.jpg",
+            "img": "/img/curated-exhibitions/exhibition-14/curated-img-2.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-14/curated-mobile-img-2.jpg",
             "alt": "Design & Recycle 2"
           },
           {
             "id": 3,
-            "img": "/img/curated-exhibitions/exhibition-12/curated-img-3.jpg",
-            "img_mobile": "/img/curated-exhibitions/exhibition-12/curated-mobile-img-3.jpg",
+            "img": "/img/curated-exhibitions/exhibition-14/curated-img-3.jpg",
+            "img_mobile": "/img/curated-exhibitions/exhibition-14/curated-mobile-img-3.jpg",
             "alt": "Design & Recycle 3"
           }
         ]

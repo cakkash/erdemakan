@@ -1399,6 +1399,16 @@ template {
   line-height: 20px;
   color: #000;
 }
+.nomad-content-container .nomad-right-block .view-case-link {
+  display: inline-block;
+  margin: 16px 0 0;
+  color: #000;
+  font-size: 14px;
+  line-height: 14px;
+}
+.nomad-content-container .nomad-right-block .view-case-link svg {
+  margin: 4px 6px 3px 0;
+}
 .nomad-content-container .nomad-right-block .detail-block + .img-block {
   margin-top: 32px;
 }
