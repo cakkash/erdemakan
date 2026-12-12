@@ -1381,10 +1381,10 @@ template {
 }
 .nomad-content-container .nomad-right-block .exhibition-title {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
-  font-weight: 500;
+  font-weight: 600;
   font-style: normal;
-  font-size: 22px;
-  line-height: 30px;
+  font-size: 26px;
+  line-height: 34px;
   color: #000;
   margin: 0 0 6px;
 }
