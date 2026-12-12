@@ -923,8 +923,10 @@ template {
   margin: 0 0 0 24px;
 }
 .works-list-root .works-list-block .text-item h2 {
-  font-size: 48px;
-  line-height: 48px;
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
   margin: 0 0 8px;
 }
 .works-list-root .works-list-block .text-item .tag-item {
@@ -937,9 +939,12 @@ template {
 }
 .works-list-root .works-list-block .text-item .subtitle-item {
   display: block;
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 400;
   font-size: 18px;
   line-height: 24px;
-  font-style: italic;
+  font-style: normal;
+  color: #BC6F4C;
   margin: 0 0 8px;
 }
 .works-list-root .works-list-block .text-item .year-item {
@@ -1390,7 +1395,7 @@ template {
 }
 .nomad-content-container .nomad-right-block .subtitle {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
-  font-weight: 500;
+  font-weight: 400;
   font-style: normal;
   color: #BC6F4C;
   margin: 0;

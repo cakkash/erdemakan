@@ -4,6 +4,13 @@
 		<meta charset="utf-8">
 		<link rel="icon" href="/favicon.svg">
 		<meta name="viewport" content="width=device-width">
+		<!-- Fontlar sayfa açılır açılmaz yüklenir (sayfa gösterimini engellemeden).
+		     Ana metin fontları önceden istenir, font.css arka planda stylesheet'e dönüştürülür. -->
+		<link rel="preload" href="/fonts/HelveticaNeue-Regular.woff" as="font" type="font/woff" crossorigin>
+		<link rel="preload" href="/fonts/HelveticaNeue-Light.woff" as="font" type="font/woff" crossorigin>
+		<link rel="preload" href="/fonts/libre-baskerville-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+		<link id="font_style" rel="preload" href="/font.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+		<noscript><link rel="stylesheet" href="/font.css"></noscript>
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
