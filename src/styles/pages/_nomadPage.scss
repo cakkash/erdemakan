@@ -27,9 +27,10 @@
         }
         // Curated Exhibitions: numara / yıl / başlık
         .index-text {
-            font-size: 28px;
-            line-height: 32px;
-            color: #000;
+            font-family: "HelveticaNeue-Bold", Arial, Helvetica, sans-serif;
+            font-size: 56px;
+            line-height: 64px;
+            color: #BC6F4C;
             margin: 0 0 16px;
         }
         .year-text, .title-text {
@@ -49,6 +50,15 @@
             &:first-child {
                 margin: 0;
             }
+        }
+        .exhibition-title {
+            font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 22px;
+            line-height: 30px;
+            color: #BC6F4C;
+            margin: 0 0 6px;
         }
         .subtitle {
             font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
@@ -137,7 +147,7 @@
         font-weight: 500;
         font-size: 14px;
         line-height: 17px;
-        color: #BC6F4C;
+        color: #888;
         font-style: normal;
         margin: 0;
     }

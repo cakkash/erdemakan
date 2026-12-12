@@ -36,6 +36,9 @@
             {/if}
         </div>
         <div class="nomad-right-block">
+            {#if item.title}
+                <div class="exhibition-title">{item.title}</div>
+            {/if}
             {#if item.subtitle}
                 <p class="subtitle">{item.subtitle}</p>
             {/if}

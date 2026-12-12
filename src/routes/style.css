@@ -1355,9 +1355,10 @@ template {
   padding: 0 32px 0 0;
 }
 .nomad-content-container .nomad-left-block .index-text {
-  font-size: 28px;
-  line-height: 32px;
-  color: #000;
+  font-family: "HelveticaNeue-Bold", Arial, Helvetica, sans-serif;
+  font-size: 56px;
+  line-height: 64px;
+  color: #BC6F4C;
   margin: 0 0 16px;
 }
 .nomad-content-container .nomad-left-block .year-text, .nomad-content-container .nomad-left-block .title-text {
@@ -1377,6 +1378,15 @@ template {
 }
 .nomad-content-container .nomad-right-block p:first-child {
   margin: 0;
+}
+.nomad-content-container .nomad-right-block .exhibition-title {
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 22px;
+  line-height: 30px;
+  color: #BC6F4C;
+  margin: 0 0 6px;
 }
 .nomad-content-container .nomad-right-block .subtitle {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
@@ -1458,7 +1468,7 @@ template {
   font-weight: 500;
   font-size: 14px;
   line-height: 17px;
-  color: #BC6F4C;
+  color: #888;
   font-style: normal;
   margin: 0;
 }
