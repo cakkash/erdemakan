@@ -51,7 +51,10 @@
             }
         }
         .subtitle {
-            font-style: italic;
+            font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+            font-weight: 500;
+            font-style: normal;
+            color: #BC6F4C;
             margin: 0;
             & + p {
                 margin: 12px 0 0;
@@ -130,10 +133,12 @@
         margin: 0 0 16px;
     }
     .curated-note {
+        font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+        font-weight: 500;
         font-size: 14px;
         line-height: 17px;
-        color: #888;
-        font-style: italic;
+        color: #BC6F4C;
+        font-style: normal;
         margin: 0;
     }
 }
