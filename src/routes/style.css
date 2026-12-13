@@ -1567,8 +1567,8 @@ template {
 .case-detail-root h2 {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
   font-weight: 600;
-  font-size: 32px;
-  line-height: 40px;
+  font-size: 26px;
+  line-height: 34px;
 }
 .case-detail-root .case-number {
   display: block;
@@ -2990,21 +2990,30 @@ template {
   font-weight: 600;
 }
 @media only screen and (max-width: 1100px) {
-  .case-detail-root h2,
+  .case-detail-root h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
   .case-detail-root .desc-block:first-child h2 {
     font-size: 28px;
     line-height: 38px;
   }
 }
 @media only screen and (max-width: 880px) {
-  .case-detail-root h2,
+  .case-detail-root h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
   .case-detail-root .desc-block:first-child h2 {
     font-size: 24px;
     line-height: 34px;
   }
 }
 @media only screen and (max-width: 460px) {
-  .case-detail-root h2,
+  .case-detail-root h2 {
+    font-size: 20px;
+    line-height: 28px;
+  }
   .case-detail-root .desc-block:first-child h2 {
     font-size: 24px;
     line-height: 29px;
