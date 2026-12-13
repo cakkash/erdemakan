@@ -1,6 +1,12 @@
 <script>
+    import {onMount} from "svelte"
+    import { lazyImage } from "../../../helper";
     import ThinkerSubMenuComponent from "../../../components/thinker/thinkerSubMenuComponent.svelte";
+    import ThinkerImgItem from "../../../components/thinker/articleImgItem.svelte";
     export let thinkerData = $$props && $$props.data ? $$props.data.thinkerData : {}
+    onMount(()=>{
+        lazyImage()
+    })
 </script>
 
 <svelte:head>
@@ -17,9 +23,13 @@
                 <p class="curated-note">{thinkerData.perspectives.note}</p>
             </div>
             {#each thinkerData.perspectives.items as item, i}
-                <div class="nomad-content-container">
+                <div class="nomad-content-container with-image">
                     <div class="nomad-left-block">
                         <div class="index-text">{String(i + 1).padStart(2, "0")}</div>
+                        <div class="title-text">{item.title}</div>
+                    </div>
+                    <div class="nomad-img-block">
+                        <ThinkerImgItem item={item}/>
                     </div>
                     <div class="nomad-right-block">
                         <div class="exhibition-title">{item.title}</div>

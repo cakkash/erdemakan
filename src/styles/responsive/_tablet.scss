@@ -451,3 +451,13 @@
       line-height: 34px;
    }
 }
+
+// Perspectives görsel kolonu (Stories kart ızgarasındaki 16px boşlukla)
+@media only screen and (max-width: 1100px) {
+   .nomad-content-container.with-image .nomad-img-block {
+      width: calc((100% - 32px) / 3);
+   }
+   .nomad-content-container.with-image .nomad-right-block {
+      padding-left: 16px;
+   }
+}

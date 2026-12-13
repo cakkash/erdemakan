@@ -946,3 +946,16 @@
         line-height: 29px;
     }
 }
+
+// Perspectives: mobilde alt alta (görsel tam genişlik)
+@media only screen and (max-width: 640px) {
+    .nomad-content-container.with-image .nomad-img-block {
+        width: 100%;
+        margin: 0 0 16px;
+    }
+    .nomad-content-container.with-image .nomad-right-block {
+        width: 100%;
+        flex: none;
+        padding-left: 0;
+    }
+}

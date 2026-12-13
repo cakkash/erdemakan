@@ -162,59 +162,101 @@
       "items": [
         {
           "title": "Why Are There So Many Chairs?",
-          "description": "Human bodies are not that different, yet we keep designing chairs."
+          "description": "Human bodies are not that different, yet we keep designing chairs.",
+          "img": "/img/perspectives/essay-1/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-1/perspective-mobile-img.jpg",
+          "alt": "Why Are There So Many Chairs?"
         },
         {
           "title": "Function Is Not an Ingredient",
-          "description": "The designer proposes an intention; the user completes the function."
+          "description": "The designer proposes an intention; the user completes the function.",
+          "img": "/img/perspectives/essay-2/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-2/perspective-mobile-img.jpg",
+          "alt": "Function Is Not an Ingredient"
         },
         {
           "title": "Perhaps We Should Learn Design History Backwards",
-          "description": "Start with the object you cannot stop looking at, and keep asking where it came from."
+          "description": "Start with the object you cannot stop looking at, and keep asking where it came from.",
+          "img": "/img/perspectives/essay-3/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-3/perspective-mobile-img.jpg",
+          "alt": "Perhaps We Should Learn Design History Backwards"
         },
         {
           "title": "The Bauhaus Was Not a Style",
-          "description": "We copied the chair and the typography, not the habit of making, failing and making again."
+          "description": "We copied the chair and the typography, not the habit of making, failing and making again.",
+          "img": "/img/perspectives/essay-4/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-4/perspective-mobile-img.jpg",
+          "alt": "The Bauhaus Was Not a Style"
         },
         {
           "title": "What Is a Good Design Drawing?",
-          "description": "Not the most impressive one, but the one that moves the design forward."
+          "description": "Not the most impressive one, but the one that moves the design forward.",
+          "img": "/img/perspectives/essay-5/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-5/perspective-mobile-img.jpg",
+          "alt": "What Is a Good Design Drawing?"
         },
         {
           "title": "Research Begins When the Reference Ends",
-          "description": "References show what exists; research creates evidence of your own."
+          "description": "References show what exists; research creates evidence of your own.",
+          "img": "/img/perspectives/essay-6/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-6/perspective-mobile-img.jpg",
+          "alt": "Research Begins When the Reference Ends"
         },
         {
           "title": "Would You Put Your Own Money Into It?",
-          "description": "Designers become remarkably practical when the tooling money is their own."
+          "description": "Designers become remarkably practical when the tooling money is their own.",
+          "img": "/img/perspectives/essay-7/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-7/perspective-mobile-img.jpg",
+          "alt": "Would You Put Your Own Money Into It?"
         },
         {
           "title": "How Close to the Edge Should Good Design Go?",
-          "description": "Different enough to move things forward, not so far that it falls off the table."
+          "description": "Different enough to move things forward, not so far that it falls off the table.",
+          "img": "/img/perspectives/essay-8/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-8/perspective-mobile-img.jpg",
+          "alt": "How Close to the Edge Should Good Design Go?"
         },
         {
           "title": "Every Design Is Redesign",
-          "description": "The question is not whether something has been done before, but what exactly we are changing, and why."
+          "description": "The question is not whether something has been done before, but what exactly we are changing, and why.",
+          "img": "/img/perspectives/essay-9/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-9/perspective-mobile-img.jpg",
+          "alt": "Every Design Is Redesign"
         },
         {
           "title": "Why Do Designers Wear Black?",
-          "description": "A CEO’s joke, and a serious question behind it: what is the designer at the table there to know?"
+          "description": "A CEO’s joke, and a serious question behind it: what is the designer at the table there to know?",
+          "img": "/img/perspectives/essay-10/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-10/perspective-mobile-img.jpg",
+          "alt": "Why Do Designers Wear Black?"
         },
         {
           "title": "What Must Never Change?",
-          "description": "When everything becomes negotiable, know what cannot disappear without losing the idea."
+          "description": "When everything becomes negotiable, know what cannot disappear without losing the idea.",
+          "img": "/img/perspectives/essay-11/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-11/perspective-mobile-img.jpg",
+          "alt": "What Must Never Change?"
         },
         {
           "title": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
-          "description": "As alternatives become effortless, choosing becomes the harder skill."
+          "description": "As alternatives become effortless, choosing becomes the harder skill.",
+          "img": "/img/perspectives/essay-12/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-12/perspective-mobile-img.jpg",
+          "alt": "When Possibility Becomes Cheap, Judgement Becomes Valuable"
         },
         {
           "title": "Do You Believe in the Aesthetics of Belief?",
-          "description": "Respect for tradition and imitation of tradition are not the same thing."
+          "description": "Respect for tradition and imitation of tradition are not the same thing.",
+          "img": "/img/perspectives/essay-13/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-13/perspective-mobile-img.jpg",
+          "alt": "Do You Believe in the Aesthetics of Belief?"
         },
         {
           "title": "What Are Designers Actually For?",
-          "description": "Not to save the world, but to ask why something should exist at all."
+          "description": "Not to save the world, but to ask why something should exist at all.",
+          "img": "/img/perspectives/essay-14/perspective-img.jpg",
+          "img_mobile": "/img/perspectives/essay-14/perspective-mobile-img.jpg",
+          "alt": "What Are Designers Actually For?"
         }
       ]
     }

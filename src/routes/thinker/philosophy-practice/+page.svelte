@@ -18,7 +18,8 @@
                         <div class="title-text">{section.label}</div>
                     </div>
                     <div class="nomad-right-block">
-                        <div class="exhibition-title">{section.title}</div>
+                        <div class="exhibition-title">{section.label}</div>
+                        <p class="subtitle">{section.title}</p>
                         {#if section.paragraphs}
                             {#each section.paragraphs as paragraph}
                                 <p>{paragraph}</p>
