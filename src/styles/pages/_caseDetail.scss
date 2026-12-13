@@ -13,6 +13,8 @@
             height: 100%;
             justify-content: center;
             color: #fff;
+            font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+            font-weight: 600;
             font-size: 48px;
         }
         img {
@@ -86,7 +88,9 @@
         }
     }
     h2{
-        font-size: 34px;
+        font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+        font-weight: 600;
+        font-size: 32px;
         line-height: 40px;
     }
     .case-number{
@@ -117,8 +121,8 @@
         &:first-child {
             margin: 48px 0 0;
             h2{
-                font-size: 48px;
-                line-height: 57px;
+                font-size: 32px;
+                line-height: 40px;
             }
             .text-item {
                 margin: 16px 0 0 0;
@@ -237,4 +241,10 @@
         }
         
     }
+}
+
+// Sıradaki case başlığı (görselin üstündeki)
+.case-detail-root .next-collection-container .next-collection-block h3 {
+    font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+    font-weight: 600;
 }
