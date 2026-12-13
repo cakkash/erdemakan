@@ -165,98 +165,112 @@
           "description": "Human bodies are not that different, yet we keep designing chairs.",
           "img": "/img/perspectives/essay-1/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-1/perspective-mobile-img.jpg",
-          "alt": "Why Are There So Many Chairs?"
+          "alt": "Why Are There So Many Chairs?",
+          "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
         },
         {
           "title": "Function Is Not an Ingredient",
           "description": "The designer proposes an intention; the user completes the function.",
           "img": "/img/perspectives/essay-2/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-2/perspective-mobile-img.jpg",
-          "alt": "Function Is Not an Ingredient"
+          "alt": "Function Is Not an Ingredient",
+          "link": "https://erdemakan.medium.com/function-is-not-an-ingredient-321aec872354"
         },
         {
           "title": "Perhaps We Should Learn Design History Backwards",
           "description": "Start with the object you cannot stop looking at, and keep asking where it came from.",
           "img": "/img/perspectives/essay-3/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-3/perspective-mobile-img.jpg",
-          "alt": "Perhaps We Should Learn Design History Backwards"
+          "alt": "Perhaps We Should Learn Design History Backwards",
+          "link": "https://erdemakan.medium.com"
         },
         {
           "title": "The Bauhaus Was Not a Style",
           "description": "We copied the chair and the typography, not the habit of making, failing and making again.",
           "img": "/img/perspectives/essay-4/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-4/perspective-mobile-img.jpg",
-          "alt": "The Bauhaus Was Not a Style"
+          "alt": "The Bauhaus Was Not a Style",
+          "link": "https://erdemakan.medium.com/the-bauhaus-wa-not-a-style-888e9eaabb76"
         },
         {
           "title": "What Is a Good Design Drawing?",
           "description": "Not the most impressive one, but the one that moves the design forward.",
           "img": "/img/perspectives/essay-5/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-5/perspective-mobile-img.jpg",
-          "alt": "What Is a Good Design Drawing?"
+          "alt": "What Is a Good Design Drawing?",
+          "link": "https://erdemakan.medium.com/what-is-a-good-design-drawing-43b52c891e0d"
         },
         {
           "title": "Research Begins When the Reference Ends",
           "description": "References show what exists; research creates evidence of your own.",
           "img": "/img/perspectives/essay-6/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-6/perspective-mobile-img.jpg",
-          "alt": "Research Begins When the Reference Ends"
+          "alt": "Research Begins When the Reference Ends",
+          "link": "https://erdemakan.medium.com"
         },
         {
           "title": "Would You Put Your Own Money Into It?",
           "description": "Designers become remarkably practical when the tooling money is their own.",
           "img": "/img/perspectives/essay-7/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-7/perspective-mobile-img.jpg",
-          "alt": "Would You Put Your Own Money Into It?"
+          "alt": "Would You Put Your Own Money Into It?",
+          "link": "https://erdemakan.medium.com/would-you-put-your-own-money-into-it-7a5f89e95cfa"
         },
         {
           "title": "How Close to the Edge Should Good Design Go?",
           "description": "Different enough to move things forward, not so far that it falls off the table.",
           "img": "/img/perspectives/essay-8/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-8/perspective-mobile-img.jpg",
-          "alt": "How Close to the Edge Should Good Design Go?"
+          "alt": "How Close to the Edge Should Good Design Go?",
+          "link": "https://erdemakan.medium.com/how-close-to-the-edge-should-good-design-go-7bbaea5c6fa0"
         },
         {
           "title": "Every Design Is Redesign",
           "description": "The question is not whether something has been done before, but what exactly we are changing, and why.",
           "img": "/img/perspectives/essay-9/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-9/perspective-mobile-img.jpg",
-          "alt": "Every Design Is Redesign"
+          "alt": "Every Design Is Redesign",
+          "link": "https://erdemakan.medium.com/every-design-is-redesign-c329742f211e"
         },
         {
           "title": "Why Do Designers Wear Black?",
           "description": "A CEO’s joke, and a serious question behind it: what is the designer at the table there to know?",
           "img": "/img/perspectives/essay-10/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-10/perspective-mobile-img.jpg",
-          "alt": "Why Do Designers Wear Black?"
+          "alt": "Why Do Designers Wear Black?",
+          "link": "https://erdemakan.medium.com/why-do-designers-wear-black-c575395028f7"
         },
         {
           "title": "What Must Never Change?",
           "description": "When everything becomes negotiable, know what cannot disappear without losing the idea.",
           "img": "/img/perspectives/essay-11/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-11/perspective-mobile-img.jpg",
-          "alt": "What Must Never Change?"
+          "alt": "What Must Never Change?",
+          "link": "https://erdemakan.medium.com"
         },
         {
           "title": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
           "description": "As alternatives become effortless, choosing becomes the harder skill.",
           "img": "/img/perspectives/essay-12/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-12/perspective-mobile-img.jpg",
-          "alt": "When Possibility Becomes Cheap, Judgement Becomes Valuable"
+          "alt": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
+          "link": "https://erdemakan.medium.com"
         },
         {
           "title": "Do You Believe in the Aesthetics of Belief?",
           "description": "Respect for tradition and imitation of tradition are not the same thing.",
           "img": "/img/perspectives/essay-13/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-13/perspective-mobile-img.jpg",
-          "alt": "Do You Believe in the Aesthetics of Belief?"
+          "alt": "Do You Believe in the Aesthetics of Belief?",
+          "link": "https://erdemakan.medium.com"
         },
         {
           "title": "What Are Designers Actually For?",
           "description": "Not to save the world, but to ask why something should exist at all.",
           "img": "/img/perspectives/essay-14/perspective-img.jpg",
           "img_mobile": "/img/perspectives/essay-14/perspective-mobile-img.jpg",
-          "alt": "What Are Designers Actually For?"
+          "alt": "What Are Designers Actually For?",
+          "link": "https://erdemakan.medium.com"
         }
       ]
     }

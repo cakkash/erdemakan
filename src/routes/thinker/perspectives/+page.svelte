@@ -34,6 +34,14 @@
                     <div class="nomad-right-block">
                         <div class="exhibition-title">{item.title}</div>
                         <p>{item.description}</p>
+                        {#if item.link}
+                            <a class="view-case-link" target="_blank" rel="noreferrer" href={item.link}>
+                                <svg width="34" height="2" viewBox="0 0 34 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="34" height="2" fill="black"/>
+                                </svg>
+                                read more
+                            </a>
+                        {/if}
                     </div>
                 </div>
             {/each}
