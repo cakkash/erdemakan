@@ -1,5 +1,5 @@
-import { getThinker } from "../../services";
-import { thinkerStoreData } from "../../store/store";
+import { getThinker } from "../../../services";
+import { thinkerStoreData } from "../../../store/store";
 
 export const load = async ({ fetch }) => {
     let thinkerData = null;

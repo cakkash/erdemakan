@@ -1,108 +1,222 @@
 {
-    "success": {
-        "thinker": {
-            "text_area": [
-                "<p>For me, design is a way of reading the world. It exists between culture and industry, memory and progress, instinct and method. I am drawn to the points where these systems collide, especially where East meets West, craft meets technology, and inherited forms encounter contemporary life. These tensions are not simply themes in my work; they are a way of questioning how design takes shape.</p>",
-                "<p>I am less interested in style than in the ideas that produce it. I ask how objects acquire meaning, how culture survives translation, how design creates value, and how something can belong to its time without becoming trapped by it. I am interested in what happens when familiar assumptions are disturbed and when different disciplines begin to inform one another. Contradiction is often where the most useful questions begin.</p>",
-                "<p><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Talks</strong>, <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Articles</strong> and <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Boards</strong> collected here extend that enquiry beyond the designed object. They move through cities, rituals, production, business, history and everyday behaviour, shifting between theory and practice. Together, they trace the way I think about design as a cultural and economic act, shaped by context but never confined by it.</p>"
-            ],
-            "talks_video": {
-                "title": "Talks",
-                "link_desc": "more on vimeo",
-                "more_on_link": "https://vimeo.com/erdemakan",
-                "video_card": [
-                    {
-                        "id": "1",
-                        "img": "/img/talks/talks-img1.jpg",
-                        "img_mobile": "/img/talks/talks-mobile-img1.jpg",
-                        "alt": "talks-img",
-                        "desc": "How Design Shapes a Bathroom Brand",
-                        "link": "https://player.vimeo.com/video/1220146545?h=0377a2ef68&autoplay=1"
-                    },
-                    {
-                        "id": "2",
-                        "img": "/img/talks/talks-img2.jpg",
-                        "img_mobile": "/img/talks/talks-mobile-img2.jpg",
-                        "alt": "talks-img",
-                        "desc": "Balancing Market Needs with Design Vision",
-                        "link": "https://player.vimeo.com/video/1220146545?h=0377a2ef68&autoplay=1"
-                    },
-                    {
-                        "id": "3",
-                        "img": "/img/talks/talks-img3.jpg",
-                        "img_mobile": "/img/talks/talks-mobile-img3.jpg",
-                        "alt": "talks-img",
-                        "desc": "Inside Zero Design Festival: An Interview",
-                        "link": "https://player.vimeo.com/video/1220147175?h=9749e46458&autoplay=1"
-                    }
-                ]
+  "success": {
+    "thinker": {
+      "text_area": [
+        "<p>For me, design is a way of reading the world. It exists between culture and industry, memory and progress, instinct and method. I am drawn to the points where these systems collide, especially where East meets West, craft meets technology, and inherited forms encounter contemporary life. These tensions are not simply themes in my work; they are a way of questioning how design takes shape.</p>",
+        "<p>I am less interested in style than in the ideas that produce it. I ask how objects acquire meaning, how culture survives translation, how design creates value, and how something can belong to its time without becoming trapped by it. I am interested in what happens when familiar assumptions are disturbed and when different disciplines begin to inform one another. Contradiction is often where the most useful questions begin.</p>",
+        "<p><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Talks</strong>, <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Articles</strong> and <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Boards</strong> collected here extend that enquiry beyond the designed object. They move through cities, rituals, production, business, history and everyday behaviour, shifting between theory and practice. Together, they trace the way I think about design as a cultural and economic act, shaped by context but never confined by it.</p>"
+      ],
+      "talks_video": {
+        "title": "Talks",
+        "link_desc": "more on vimeo",
+        "more_on_link": "https://vimeo.com/erdemakan",
+        "video_card": [
+          {
+            "id": "1",
+            "img": "/img/talks/talks-img1.jpg",
+            "img_mobile": "/img/talks/talks-mobile-img1.jpg",
+            "alt": "talks-img",
+            "desc": "How Design Shapes a Bathroom Brand",
+            "link": "https://player.vimeo.com/video/1220146545?h=0377a2ef68&autoplay=1"
+          },
+          {
+            "id": "2",
+            "img": "/img/talks/talks-img2.jpg",
+            "img_mobile": "/img/talks/talks-mobile-img2.jpg",
+            "alt": "talks-img",
+            "desc": "Balancing Market Needs with Design Vision",
+            "link": "https://player.vimeo.com/video/1220146545?h=0377a2ef68&autoplay=1"
+          },
+          {
+            "id": "3",
+            "img": "/img/talks/talks-img3.jpg",
+            "img_mobile": "/img/talks/talks-mobile-img3.jpg",
+            "alt": "talks-img",
+            "desc": "Inside Zero Design Festival: An Interview",
+            "link": "https://player.vimeo.com/video/1220147175?h=9749e46458&autoplay=1"
+          }
+        ]
+      },
+      "content": [
+        {
+          "id": "1",
+          "title": "Articles",
+          "link_desc": "more on medium.com",
+          "more_on_link": "https://erdemakan.medium.com",
+          "video_card": [
+            {
+              "id": "1",
+              "img": "/img/articles/articles-img1.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img1.jpg",
+              "alt": "articles-img",
+              "desc": "Why Do Designers Wear Black?",
+              "link": "https://erdemakan.medium.com/why-do-designers-wear-black-c575395028f7"
             },
-            "content": [
-                {
-                    "id": "1",
-                    "title": "Articles",
-                    "link_desc": "more on medium.com",
-                    "more_on_link": "https://erdemakan.medium.com",
-                    "video_card": [
-                        {
-                            "id": "1",
-                            "img": "/img/articles/articles-img1.jpg",
-                            "img_mobile": "/img/articles/articles-mobile-img1.jpg",
-                            "alt": "articles-img",
-                            "desc": "Why Do Designers Wear Black?",
-                            "link": "https://erdemakan.medium.com/why-do-designers-wear-black-c575395028f7"
-                        },
-                        {
-                            "id": "2",
-                            "img": "/img/articles/articles-img2.jpg",
-                            "img_mobile": "/img/articles/articles-mobile-img2.jpg",
-                            "alt": "articles-img",
-                            "desc": "Why Are There So Many Chairs?",
-                            "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
-                        },
-                        {
-                            "id": "3",
-                            "img": "/img/articles/articles-img3.jpg",
-                            "img_mobile": "/img/articles/articles-mobile-img3.jpg",
-                            "alt": "articles-img",
-                            "desc": "Would You Put Your Own Money Into It?",
-                            "link": "https://erdemakan.medium.com/would-you-put-your-own-money-into-it-7a5f89e95cfa"
-                        }
-                    ]
-                },
-                {
-                    "id": "2",
-                    "title": "Boards",
-                    "link_desc": "more on pinterest",
-                    "more_on_link": "https://pin.it/2N87oXk",
-                    "video_card": [
-                        {
-                            "id": "1",
-                            "img": "/img/boards-img1.jpg",
-                            "img_mobile": "/img/boards-mobile-img1.jpg",
-                            "alt": "boards-img",
-                            "desc": "Vivamus nec tristique dui. Integer in scelerisque justo.",
-                            "link": "https://pin.it/2N87oXk"
-                        },
-                        {
-                            "id": "2",
-                            "img": "/img/boards-img2.jpg",
-                            "img_mobile": "/img/boards-mobile-img2.jpg",
-                            "alt": "boards-img",
-                            "desc": "Maecenas mi leo, facilisis et enim sit amet",
-                            "link": "https://pin.it/2N87oXk"
-                        },
-                        {
-                            "id": "3",
-                            "img": "/img/boards-img3.jpg",
-                            "img_mobile": "/img/boards-mobile-img3.jpg",
-                            "alt": "boards-img",
-                            "desc": "Roncus tempus purus.",
-                            "link": "https://pin.it/2N87oXk"
-                        }
-                    ]
-                }
-            ]
+            {
+              "id": "2",
+              "img": "/img/articles/articles-img2.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img2.jpg",
+              "alt": "articles-img",
+              "desc": "Why Are There So Many Chairs?",
+              "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
+            },
+            {
+              "id": "3",
+              "img": "/img/articles/articles-img3.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img3.jpg",
+              "alt": "articles-img",
+              "desc": "Would You Put Your Own Money Into It?",
+              "link": "https://erdemakan.medium.com/would-you-put-your-own-money-into-it-7a5f89e95cfa"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "Boards",
+          "link_desc": "more on pinterest",
+          "more_on_link": "https://pin.it/2N87oXk",
+          "video_card": [
+            {
+              "id": "1",
+              "img": "/img/boards-img1.jpg",
+              "img_mobile": "/img/boards-mobile-img1.jpg",
+              "alt": "boards-img",
+              "desc": "Vivamus nec tristique dui. Integer in scelerisque justo.",
+              "link": "https://pin.it/2N87oXk"
+            },
+            {
+              "id": "2",
+              "img": "/img/boards-img2.jpg",
+              "img_mobile": "/img/boards-mobile-img2.jpg",
+              "alt": "boards-img",
+              "desc": "Maecenas mi leo, facilisis et enim sit amet",
+              "link": "https://pin.it/2N87oXk"
+            },
+            {
+              "id": "3",
+              "img": "/img/boards-img3.jpg",
+              "img_mobile": "/img/boards-mobile-img3.jpg",
+              "alt": "boards-img",
+              "desc": "Roncus tempus purus.",
+              "link": "https://pin.it/2N87oXk"
+            }
+          ]
         }
+      ]
+    },
+    "philosophy": {
+      "sections": [
+        {
+          "label": "An Evolving Design Philosophy",
+          "title": "Finding Balance in Contradictions",
+          "paragraphs": [
+            "I have always been drawn to opposites. Natural and artificial, technology and craftsmanship, reality and dreams, tradition and modernity. Above all, East and West. Growing up in Istanbul, where different cultures, histories and ways of living coexist, probably made contradictions feel natural to me.",
+            "For years, my approach to design has been to bring these opposites together, sometimes finding an unexpected balance, sometimes exaggerating the tension between them. I enjoy questioning conventions, playing with clichés and moving between cultures and disciplines. My early studio works followed a principle I still like: “Think as Eastern as possible, until it looks Western.”",
+            "My education in mechanical engineering, industrial design and design management gave me different ways of understanding problems. Yet I have always believed just as strongly in self-directed learning, intellectual curiosity and the freedom to explore subjects beyond one’s formal expertise.",
+            "Over time, my understanding of opposites has expanded. Art and engineering led me to explore the boundaries between disciplines. Later, theory and practice, creativity and feasibility, value and revenue became equally interesting tensions to work with.",
+            "I have come to see design as a way of negotiating these relationships, but also as a way of imagining what does not yet exist. An idea needs imagination, but it also needs to work. It may have cultural and emotional value, but it may also need to make commercial sense. Sustainability and wellbeing have added further questions about what we create, why we create it and what happens afterwards.",
+            "The contradictions haven’t disappeared. Over time, I’ve simply learned to work with them at different scales, from the form of an object to the direction of a business."
+          ]
+        },
+        {
+          "label": "From Thinking to Practice",
+          "title": "From Crossing Disciplines to Creating Value",
+          "blocks": [
+            {
+              "period": "2003–2012",
+              "heading": "Beyond Disciplines",
+              "paragraphs": [
+                "In the early 2000s, I became interested in what happens when different kinds of knowledge meet: engineering and craft, objects and architecture, design and its audience.",
+                "That curiosity led me to co-found maybedesign in 2003, an interdisciplinary practice with studios in Istanbul and Vienna. Alongside it came maybeshop, an early design retail initiative in Türkiye, and maybeshow, a programme of exhibitions I curated to bring designers, manufacturers and the public together.",
+                "The belief behind all three was simple: design needed new spaces and new ways of reaching people. Rather than wait for them, we built them."
+              ]
+            },
+            {
+              "period": "2012–Present",
+              "heading": "Design as a Means of Creating Value",
+              "paragraphs": [
+                "Over time, my question shifted from what design could be to what it could change. I became more interested in how creative thinking anticipates emerging needs and turns new possibilities into viable products, businesses and improvements in everyday life, with sustainability and wellbeing part of that question rather than an afterthought.",
+                "Ten years as Design Director at VitrA, leading design across five international brands, taught me that every design decision is also a portfolio decision and a brand decision. At Kingfisher, the same question returned at a different scale: how to keep design direction close to customer needs across international teams.",
+                "Entrepreneurship asks it more directly. With Boğaç Şimşir, I co-founded BOxER Design & Strategy and later 021works, bringing design, engineering and business thinking into the same room. GSC, a start-up developing new approaches to personal hygiene, puts the same ideas to the test.",
+                "Working at such different scales, from independent experiments to international organisations, has repeatedly challenged my assumptions about what design can achieve. I remain interested in the tension between what we can imagine, what we can make and what can genuinely create value."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Exchange",
+          "title": "Thinking and Making Together",
+          "paragraphs": [
+            "I have always seen design as a collective intellectual process. Some of my most useful questions have come from students, juries and other designers rather than from briefs.",
+            "Teaching has been a constant thread: at FHNW in Switzerland, Parsons in New York and Art Center Huarte in Spain; at Istanbul Bilgi University since 2006; and at Anadolu, Yeditepe and Özyeğin universities. A classroom is one of the few places where a designer has to explain not only what works, but why.",
+            "Juries, including the iF Design Award, and advisory work with MOSFED, the Turkish Furniture Manufacturers Federation, offer another view: design seen across an industry rather than from inside a single project.",
+            "Curating extends the same exchange. Each exhibition begins with a question I cannot answer alone.",
+            "Whether in a classroom, a jury or an exhibition, I value the exchange itself. Working with others remains one of the best ways I know to keep learning."
+          ]
+        }
+      ]
+    },
+    "perspectives": {
+      "series": "On Design",
+      "note": "A series of fourteen essays published on Medium.",
+      "items": [
+        {
+          "title": "Why Are There So Many Chairs?",
+          "description": "Human bodies are not that different, yet we keep designing chairs."
+        },
+        {
+          "title": "Function Is Not an Ingredient",
+          "description": "The designer proposes an intention; the user completes the function."
+        },
+        {
+          "title": "Perhaps We Should Learn Design History Backwards",
+          "description": "Start with the object you cannot stop looking at, and keep asking where it came from."
+        },
+        {
+          "title": "The Bauhaus Was Not a Style",
+          "description": "We copied the chair and the typography, not the habit of making, failing and making again."
+        },
+        {
+          "title": "What Is a Good Design Drawing?",
+          "description": "Not the most impressive one, but the one that moves the design forward."
+        },
+        {
+          "title": "Research Begins When the Reference Ends",
+          "description": "References show what exists; research creates evidence of your own."
+        },
+        {
+          "title": "Would You Put Your Own Money Into It?",
+          "description": "Designers become remarkably practical when the tooling money is their own."
+        },
+        {
+          "title": "How Close to the Edge Should Good Design Go?",
+          "description": "Different enough to move things forward, not so far that it falls off the table."
+        },
+        {
+          "title": "Every Design Is Redesign",
+          "description": "The question is not whether something has been done before, but what exactly we are changing, and why."
+        },
+        {
+          "title": "Why Do Designers Wear Black?",
+          "description": "A CEO’s joke, and a serious question behind it: what is the designer at the table there to know?"
+        },
+        {
+          "title": "What Must Never Change?",
+          "description": "When everything becomes negotiable, know what cannot disappear without losing the idea."
+        },
+        {
+          "title": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
+          "description": "As alternatives become effortless, choosing becomes the harder skill."
+        },
+        {
+          "title": "Do You Believe in the Aesthetics of Belief?",
+          "description": "Respect for tradition and imitation of tradition are not the same thing."
+        },
+        {
+          "title": "What Are Designers Actually For?",
+          "description": "Not to save the world, but to ask why something should exist at all."
+        }
+      ]
     }
+  }
 }

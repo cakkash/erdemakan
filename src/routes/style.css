@@ -2897,19 +2897,39 @@ template {
 .not-found-root .text-block span {
   display: block;
 }
+.curated-intro .intro-title {
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+  color: #000;
+  margin: 0 0 8px;
+}
 @media only screen and (max-width: 1100px) {
+  .curated-intro .intro-title {
+    font-size: 28px;
+    line-height: 38px;
+  }
   .nomad-content-container .nomad-right-block .exhibition-title {
     font-size: 28px;
     line-height: 38px;
   }
 }
 @media only screen and (max-width: 880px) {
+  .curated-intro .intro-title {
+    font-size: 24px;
+    line-height: 34px;
+  }
   .nomad-content-container .nomad-right-block .exhibition-title {
     font-size: 24px;
     line-height: 34px;
   }
 }
 @media only screen and (max-width: 460px) {
+  .curated-intro .intro-title {
+    font-size: 24px;
+    line-height: 29px;
+  }
   .nomad-content-container .nomad-right-block .exhibition-title {
     font-size: 24px;
     line-height: 29px;

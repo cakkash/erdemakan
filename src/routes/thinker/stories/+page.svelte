@@ -1,10 +1,10 @@
 <script>
     import {page} from "$app/stores"
-  import VideoFrame from "../../components/thinker/videoFrame.svelte";
+  import VideoFrame from "../../../components/thinker/videoFrame.svelte";
   import {onMount} from "svelte"
-  import { lazyImage } from "../../helper";
-  import ThinkerImgItem from "../../components/thinker/articleImgItem.svelte";
-  import { THINKER } from "../../constans/routePaths.svelte";
+  import { lazyImage } from "../../../helper";
+  import ThinkerImgItem from "../../../components/thinker/articleImgItem.svelte";
+  import ThinkerSubMenuComponent from "../../../components/thinker/thinkerSubMenuComponent.svelte";
    
 
     export let thinkerData = $$props && $$props.data ?  $$props.data.thinkerData: {}
@@ -31,19 +31,14 @@
 </script>
 
 <svelte:head>
-    <title>Erdem Akan | Thinker</title>
+    <title>Erdem Akan | Stories</title>
     <meta name="description" content="Thinker Page" />
 </svelte:head>
 
 
 {#if thinkerData && thinkerData.thinker} 
 <div class="thinker-root">
-    <div class="sub-menu-block mobile">
-        <h1>
-            <a href={THINKER} class={`${$page.url.pathname === THINKER ? "active":""}`}>The thinker</a>
-        </h1>
-        
-    </div>
+    <ThinkerSubMenuComponent/>
     <div class="thinker-wrapper safe-area">
         <div class="thinker-container">
             <div class="text-block">
