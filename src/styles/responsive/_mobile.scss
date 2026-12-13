@@ -939,4 +939,10 @@
     }
 }
 
-
+// Curated Exhibitions sergi adı: Works başlığıyla aynı
+@media only screen and (max-width: 460px) {
+    .nomad-content-container .nomad-right-block .exhibition-title {
+        font-size: 24px;
+        line-height: 29px;
+    }
+}
