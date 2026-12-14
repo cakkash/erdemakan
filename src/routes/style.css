@@ -421,7 +421,7 @@ template {
   fill: #AAAAAA;
 }
 .slider-banner-root .text-item p {
-  font-size: 20px;
+  font-size: 18px;
   margin: 4px 0 24px;
 }
 .slider-banner-root .text-item svg {
@@ -2626,7 +2626,7 @@ template {
     font-size: 14px;
   }
   .slider-banner-root .text-item p {
-    font-size: 16px;
+    font-size: 14px;
   }
   .slider-banner-root .text-item a {
     font-size: 14px;
