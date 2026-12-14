@@ -910,7 +910,8 @@ template {
 }
 .works-list-root .works-list-block .img-item .slider-counter {
   position: absolute;
-  right: 12px;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 12px;
   z-index: 30;
   padding: 4px 8px;
