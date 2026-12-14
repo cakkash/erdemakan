@@ -12,9 +12,12 @@
   export let index;
   export let imgTransitionVal;
 
-  // Başlığın ilk satırını (ilk <br/>'ye kadar olan kısım) Libre Baskerville ile göstermek için sarar
+  // Başlığın ilk satırını (first-line, Helvetica) ve onun altındaki satırı (second-line, Libre Baskerville)
+  // ayrı stillemek için sarar
   const withFirstLine = (html) =>
-    String(html).replace(/^(\s*<p[^>]*>)([^<]*?)(<br\s*\/?>)/i, '$1<span class="first-line">$2</span>$3')
+    String(html)
+      .replace(/^(\s*<p[^>]*>)([^<]*?)(<br\s*\/?>)/i, '$1<span class="first-line">$2</span>$3')
+      .replace(/(<\/span><br\s*\/?>)([^<]+)/i, '$1<span class="second-line">$2</span>')
 
   
  

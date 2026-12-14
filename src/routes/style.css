@@ -3023,10 +3023,19 @@ template {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
   font-weight: 400;
 }
-.case-slider-container .slider-item .text-item .first-line {
+.case-slider-container .slider-item .text-item .first-line,
+.case-slider-container .slider-item .text-item .second-line {
   font-size: inherit;
   line-height: inherit;
   margin: 0;
+}
+.case-slider-container .slider-item .text-item .first-line {
+  font-family: "HelveticaNeue-Regular", Helvetica, Arial, sans-serif;
+  font-weight: normal;
+}
+.case-slider-container .slider-item .text-item .second-line {
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 400;
 }
 .slider-banner-root .text-item .first-line {
   font-size: 26px;
