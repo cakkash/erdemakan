@@ -749,14 +749,14 @@
     line-height: inherit;
     margin: 0;
 }
-// kartlar: 1. satır Helvetica, 2. satır Libre Baskerville
+// kartlar: 1. satır Libre Baskerville, 2. satır Helvetica Bold, 3. satır varsayılan (Helvetica)
 .case-slider-container .slider-item .text-item .first-line {
-    font-family: "HelveticaNeue-Regular", Helvetica, Arial, sans-serif;
-    font-weight: normal;
-}
-.case-slider-container .slider-item .text-item .second-line {
     font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
     font-weight: 400;
+}
+.case-slider-container .slider-item .text-item .second-line {
+    font-family: "HelveticaNeue-Bold", Helvetica, Arial, sans-serif;
+    font-weight: normal;
 }
 // banner: ilk satır 26px; satır yüksekliği artınca alt satırla arası açılır
 .slider-banner-root .text-item .first-line {
