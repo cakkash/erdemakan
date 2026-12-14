@@ -12,6 +12,10 @@
   export let index;
   export let imgTransitionVal;
 
+  // Başlığın ilk satırını (ilk <br/>'ye kadar olan kısım) Libre Baskerville ile göstermek için sarar
+  const withFirstLine = (html) =>
+    String(html).replace(/^(\s*<p[^>]*>)([^<]*?)(<br\s*\/?>)/i, '$1<span class="first-line">$2</span>$3')
+
   
  
     const onLoad = () => {
@@ -60,7 +64,7 @@
   <div class="text-item">
     <!-- <span>{item.designer_type}</span> -->
     <!-- <p>{item.year}</p> -->
-    {@html item.title}
+    {@html withFirstLine(item.title)}
     <!-- <p>{item.title}</p> -->
     <a href={item.link}>
       <svg width="34" height="2" viewBox="0 0 34 2" fill="none" xmlns="http://www.w3.org/2000/svg">

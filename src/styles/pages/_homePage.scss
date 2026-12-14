@@ -736,3 +736,16 @@
         margin: 0;
     }
 }
+
+// Ana sayfa banner ve kartlarında başlığın ilk satırı
+.first-line {
+    font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+// banner ve kart metinlerindeki genel "span" kuralları (boyut, kenar boşluğu) ilk satırı etkilemesin
+.slider-banner-root .text-item .first-line,
+.case-slider-container .slider-item .text-item .first-line {
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}

@@ -3,6 +3,10 @@
   import { onDestroy, onMount } from "svelte";
   import { CASE_DETAIL } from "../../constans/routePaths.svelte";
   export let banner;
+
+  // Başlığın ilk satırını (ilk <br/>'ye kadar olan kısım) Libre Baskerville ile göstermek için sarar
+  const withFirstLine = (html) =>
+    String(html).replace(/^(\s*<p[^>]*>)([^<]*?)(<br\s*\/?>)/i, '$1<span class="first-line">$2</span>$3')
   let sliderContainer;
   let activeIndex = 0;
   let maxTranslateValue = 0;
@@ -142,7 +146,7 @@
         <div class="gradient-bg"></div>
         <div class="text-item">
           <!-- <span>{item.title_date}</span>  -->
-          {@html item.title}
+          {@html withFirstLine(item.title)}
           <a href={item.link}>
               <svg
                 width="34"
