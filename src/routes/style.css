@@ -3023,9 +3023,19 @@ template {
   font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
   font-weight: 400;
 }
-.slider-banner-root .text-item .first-line,
 .case-slider-container .slider-item .text-item .first-line {
   font-size: inherit;
   line-height: inherit;
   margin: 0;
+}
+.slider-banner-root .text-item .first-line {
+  font-size: 26px;
+  line-height: 34px;
+  margin: 0;
+}
+@media only screen and (max-width: 500px) {
+  .slider-banner-root .text-item .first-line {
+    font-size: 22px;
+    line-height: 30px;
+  }
 }

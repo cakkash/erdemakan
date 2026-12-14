@@ -970,3 +970,11 @@
         line-height: 29px;
     }
 }
+
+// Banner ilk satır: mobilde 22px
+@media only screen and (max-width: 500px) {
+    .slider-banner-root .text-item .first-line {
+        font-size: 22px;
+        line-height: 30px;
+    }
+}
