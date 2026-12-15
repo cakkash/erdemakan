@@ -282,8 +282,8 @@
                 {
                     "title": "Design, Market and the Right to Experiment",
                     "text": "<p>The collection was eventually presented at the Nişantaşı jewellery store of my friends Ela Cindoruk and Nazan Pak, who generously hosted both the pieces and the launch. At that point, I was confident we had created something meaningful. I liked the work, and the difficulties encountered in production had strengthened my belief in it. Three months later, almost nothing had sold. I withdrew the collection.</p><p>That experience was uncomfortable but important. Perhaps some products do not exist because there is simply no demand for them. But design cannot always know this before testing the idea.</p><p>If every design project begins only with proven demand, design can do little more than reproduce what the market already understands.</p><p>Cliché became a lesson in both ambition and humility: push materials, craftsmanship and conventions when there is a meaningful question to explore but remain prepared for the market to answer differently. Commercial success is one form of validation; understanding the boundaries of acceptance is another. The market had answered, and the answer was useful. Innovation needs room for experiments whose value may sometimes be learning rather than immediate sales.</p>",
-                    "img": "/img/case-detail/case-4/case-detail-img.jpg",
-                    "img_mobile": "/img/case-detail/case-4/case-detail-mobile-img.jpg",
+                    "img": "/img/case-detail/case-4/case-detail-img-2.jpg",
+                    "img_mobile": "/img/case-detail/case-4/case-detail-mobile-img-2.jpg",
                     "alt": "case-detail"
                 }
             ],
@@ -294,35 +294,43 @@
                         "id": 1,
                         "img": "/img/case-detail/case-4/detail-slider-img.jpg",
                         "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img.jpg",
-                        "alt": "case-detail"
+                        "alt": "Cliché drop necklace"
                     },
                     {
                         "id": 2,
-                        "title": "Creation & implementation",
-                        "img": "/img/case-detail/case-4/detail-slider-img.jpg",
-                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img.jpg",
-                        "alt": "case-detail"
+                        "img": "/img/case-detail/case-4/detail-slider-img-2.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-2.jpg",
+                        "alt": "Cliché Fall In bangles"
                     },
                     {
                         "id": 3,
-                        "title": "Creation & implementation",
-                        "img": "/img/case-detail/case-4/detail-slider-img.jpg",
-                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img.jpg",
-                        "alt": "case-detail"
+                        "img": "/img/case-detail/case-4/detail-slider-img-3.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-3.jpg",
+                        "alt": "Cliché Free earring bangle"
                     },
                     {
                         "id": 4,
-                        "title": "Creation & implementation",
-                        "img": "/img/case-detail/case-4/detail-slider-img.jpg",
-                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img.jpg",
-                        "alt": "case-detail"
+                        "img": "/img/case-detail/case-4/detail-slider-img-4.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-4.jpg",
+                        "alt": "Cliché Hold Me ring"
                     },
                     {
                         "id": 5,
-                        "title": "Creation & implementation",
-                        "img": "/img/case-detail/case-4/detail-slider-img.jpg",
-                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img.jpg",
-                        "alt": "case-detail"
+                        "img": "/img/case-detail/case-4/detail-slider-img-5.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-5.jpg",
+                        "alt": "Cliché Infinity pearl ring"
+                    },
+                    {
+                        "id": 6,
+                        "img": "/img/case-detail/case-4/detail-slider-img-6.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-6.jpg",
+                        "alt": "Cliché Love necklace"
+                    },
+                    {
+                        "id": 7,
+                        "img": "/img/case-detail/case-4/detail-slider-img-7.jpg",
+                        "img_mobile": "/img/case-detail/case-4/detail-slider-mobile-img-7.jpg",
+                        "alt": "Cliché Three Times ring"
                     }
                 ]
             },
