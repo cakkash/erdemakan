@@ -1383,9 +1383,10 @@ template {
   padding: 0 32px 0 0;
 }
 .nomad-content-container .nomad-left-block .title-text.philosophy-title {
-  font-size: 24px;
-  line-height: 29px;
+  font-size: 20px;
+  line-height: 24px;
   color: #000;
+  white-space: nowrap;
 }
 .nomad-content-container .nomad-right-block {
   width: 83.5%;

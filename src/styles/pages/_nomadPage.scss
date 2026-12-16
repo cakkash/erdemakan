@@ -42,9 +42,10 @@
         }
         // Philosophy & Practice: soldaki "How I Think / Work / Learn" başlıkları
         .title-text.philosophy-title {
-            font-size: 24px;
-            line-height: 29px;
+            font-size: 20px;
+            line-height: 24px;
             color: #000;
+            white-space: nowrap;
         }
     }
     .nomad-right-block {

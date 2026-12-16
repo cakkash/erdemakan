@@ -15,13 +15,7 @@
             {#each thinkerData.philosophy.sections as section}
                 <div class="nomad-content-container">
                     <div class="nomad-left-block">
-                        <div class="title-text philosophy-title">
-                            {#if section.left_label}
-                                {section.left_label.split(" ")[0]}<br />{section.left_label.split(" ").slice(1).join(" ")}
-                            {:else}
-                                {section.label}
-                            {/if}
-                        </div>
+                        <div class="title-text philosophy-title">{section.left_label || section.label}</div>
                     </div>
                     <div class="nomad-right-block">
                         <div class="exhibition-title">{section.label}</div>
