@@ -31,8 +31,8 @@
 </script>
 
 <svelte:head>
-    <title>Erdem Akan | Stories</title>
-    <meta name="description" content="Thinker Page" />
+    <title>Erdem Akan | Perspectives &amp; Stories</title>
+    <meta name="description" content="Perspectives &amp; Stories: articles and dialogues on design by Erdem Akan" />
 </svelte:head>
 
 
@@ -46,6 +46,30 @@
                     {@html text}
                 {/each}
             </div>
+            {#each thinkerData.thinker.content as contentData}
+                <div class="content-container">
+                    <div class="head-block">
+                        <h2>{contentData.title}</h2>
+                        <a target="_blank" rel="noreferrer" href={contentData.more_on_link}>
+                            <svg width="34" height="2" viewBox="0 0 34 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="34" height="2" fill="black"/>
+                            </svg>                                
+                            {contentData.link_desc}
+                        </a>
+                    </div>
+                    <div  class="card-block">
+                        {#each contentData.video_card as item}
+                            <a target="_blank" rel="noreferrer" href={item.link} class="card-item">
+                                
+                                <ThinkerImgItem item={item}/>
+                                <div class="desc-item">
+                                    <p>{item.desc}</p>
+                                </div>
+                            </a>
+                        {/each}
+                    </div>
+                </div>
+            {/each}
             <div class="talks-container">
                 <div class="head-block">
                     <h2>{thinkerData && thinkerData.thinker.talks_video && thinkerData.thinker.talks_video.title}</h2>
@@ -103,30 +127,6 @@
                     {/each}
                 </div>
             </div>
-            {#each thinkerData.thinker.content as contentData}
-                <div class="content-container">
-                    <div class="head-block">
-                        <h2>{contentData.title}</h2>
-                        <a target="_blank" rel="noreferrer" href={contentData.more_on_link}>
-                            <svg width="34" height="2" viewBox="0 0 34 2" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="34" height="2" fill="black"/>
-                            </svg>                                
-                            {contentData.link_desc}
-                        </a>
-                    </div>
-                    <div  class="card-block">
-                        {#each contentData.video_card as item}
-                            <a target="_blank" rel="noreferrer" href={item.link} class="card-item">
-                                
-                                <ThinkerImgItem item={item}/>
-                                <div class="desc-item">
-                                    <p>{item.desc}</p>
-                                </div>
-                            </a>
-                        {/each}
-                    </div>
-                </div>
-            {/each}
         </div>
     </div>
 </div>

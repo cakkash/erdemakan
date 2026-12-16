@@ -41,15 +41,16 @@
     }
     
     .talks-container  {
-        padding: 0 0 32px 0;
-        border-bottom: 1px solid #DDD;; 
+        padding: 32px 0 0 0;
         .head-block {
             margin: 0 0 8px 0;
             display: flex;
             justify-content: space-between;
             h2{
-                font-size: 48px;
-                line-height: 48px;
+                font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 40px;
             }
             
         }
@@ -94,7 +95,7 @@
     }
     
     .content-container  { 
-        padding: 32px 0;
+        padding: 0 0 32px 0;
         border-bottom: 1px solid #DDD;
         &:last-child {
             border-bottom: none;
@@ -104,26 +105,30 @@
             display: flex;
             justify-content: space-between;
             h2 {
-                font-size: 48px;
-                line-height: 48px;
+                font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 40px;
             }
             
         }
     
         .card-block {
-            display: flex;
-            
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 32px 24px;
         }
-    
+
         .card-item {
-            margin: 0 0 0 24px;
-            &:first-child {
-                margin: 0;
-            }
+            margin: 0;
             .img-item  {
                 margin: 0 0 8px; 
                 picture{
                     display: flex;
+                }
+                img {
+                    width: 100%;
+                    height: auto;
                 }
             }
             p {

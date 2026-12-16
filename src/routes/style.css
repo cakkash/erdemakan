@@ -1246,8 +1246,7 @@ template {
   margin: 0;
 }
 .thinker-root .talks-container {
-  padding: 0 0 32px 0;
-  border-bottom: 1px solid #DDD;
+  padding: 32px 0 0 0;
 }
 .thinker-root .talks-container .head-block {
   margin: 0 0 8px 0;
@@ -1255,8 +1254,10 @@ template {
   justify-content: space-between;
 }
 .thinker-root .talks-container .head-block h2 {
-  font-size: 48px;
-  line-height: 48px;
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40px;
 }
 .thinker-root .talks-container .card-block {
   display: flex;
@@ -1294,7 +1295,7 @@ template {
   color: #000;
 }
 .thinker-root .content-container {
-  padding: 32px 0;
+  padding: 0 0 32px 0;
   border-bottom: 1px solid #DDD;
 }
 .thinker-root .content-container:last-child {
@@ -1306,16 +1307,17 @@ template {
   justify-content: space-between;
 }
 .thinker-root .content-container .head-block h2 {
-  font-size: 48px;
-  line-height: 48px;
+  font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40px;
 }
 .thinker-root .content-container .card-block {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
 }
 .thinker-root .content-container .card-item {
-  margin: 0 0 0 24px;
-}
-.thinker-root .content-container .card-item:first-child {
   margin: 0;
 }
 .thinker-root .content-container .card-item .img-item {
@@ -1323,6 +1325,10 @@ template {
 }
 .thinker-root .content-container .card-item .img-item picture {
   display: flex;
+}
+.thinker-root .content-container .card-item .img-item img {
+  width: 100%;
+  height: auto;
 }
 .thinker-root .content-container .card-item p {
   font-size: 18px;
@@ -1872,7 +1878,7 @@ template {
     line-height: 22px;
   }
   .thinker-root .talks-container .head-block h2 {
-    font-size: 36px;
+    font-size: 32px;
   }
   .thinker-root .talks-container .card-item {
     margin: 0 0 0 16px;
@@ -1882,10 +1888,13 @@ template {
     line-height: 22px;
   }
   .thinker-root .content-container .head-block h2 {
-    font-size: 36px;
+    font-size: 32px;
+  }
+  .thinker-root .content-container .card-block {
+    gap: 24px 16px;
   }
   .thinker-root .content-container .card-item {
-    margin: 0 0 0 16px;
+    margin: 0;
   }
   .thinker-root .content-container .card-item p {
     font-size: 16px;
@@ -2432,7 +2441,7 @@ template {
     margin: 0px 0 7px;
   }
   .thinker-root .talks-container {
-    padding: 0 0 42px 0;
+    padding: 42px 0 0 0;
   }
   .thinker-root .talks-container .card-block {
     flex-direction: column;
@@ -2447,10 +2456,12 @@ template {
     width: 100%;
   }
   .thinker-root .content-container {
-    padding: 42px 0;
+    padding: 0 0 42px 0;
   }
   .thinker-root .content-container .card-block {
+    display: flex;
     flex-direction: column;
+    gap: 0;
   }
   .thinker-root .content-container .card-item {
     margin: 42px 0 0;
@@ -2657,6 +2668,7 @@ template {
   }
   .thinker-root .content-container .head-block h2 {
     font-size: 24px;
+    line-height: 29px;
   }
   .contact-root .contact-wrapper {
     padding: 0 0 0 24px;

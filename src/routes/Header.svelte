@@ -1,6 +1,6 @@
 <script>
 	import { page } from '$app/stores';
-	import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS, THINKER_PHILOSOPHY, THINKER_PERSPECTIVES, THINKER_STORIES } from '../constans/routePaths.svelte';
+	import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS, THINKER_PHILOSOPHY, THINKER_STORIES } from '../constans/routePaths.svelte';
 	import {onDestroy, onMount} from "svelte";
     let isMobile;
 	let isDesignerToggle = false;
@@ -181,15 +181,13 @@
 					</div>
 					{:else}
 					<a  href={THINKER_PHILOSOPHY} class={`${$page.url.pathname === THINKER_PHILOSOPHY || 
-						$page.url.pathname === THINKER_PERSPECTIVES || 
 						$page.url.pathname === THINKER_STORIES ? "active" : ""}`}>
 						The Thinker
 					</a>
 					{/if}
 					<ul class="open-link-menu-block">
 						<li><a on:click={closeMenu} class={`${$page.url.pathname === THINKER_PHILOSOPHY ? "active" : ""}`} href={THINKER_PHILOSOPHY}>Philosophy &amp; Practice</a></li>
-						<li><a on:click={closeMenu} class={`${$page.url.pathname === THINKER_PERSPECTIVES ? "active" : ""}`} href={THINKER_PERSPECTIVES}>Perspectives</a></li>
-						<li><a on:click={closeMenu} class={`${$page.url.pathname === THINKER_STORIES ? "active" : ""}`} href={THINKER_STORIES}>Stories</a></li>
+						<li><a on:click={closeMenu} class={`${$page.url.pathname === THINKER_STORIES ? "active" : ""}`} href={THINKER_STORIES}>Perspectives &amp; Stories</a></li>
 					</ul>
 				</li>
 				<li class="menu-block"><a on:click={closeMenu} href={CONTACT} class={`${$page.url.pathname === CONTACT ? "active" : ""}`}>Contact</a></li>

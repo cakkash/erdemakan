@@ -498,7 +498,7 @@
             }
         }
         .talks-container {
-            padding: 0 0 42px 0;
+            padding: 42px 0 0 0;
             .card-block {
                 flex-direction: column;
             }
@@ -515,9 +515,11 @@
         }
 
         .content-container {
-            padding: 42px 0;
+            padding: 0 0 42px 0;
             .card-block {
+                display: flex;
                 flex-direction: column;
+                gap: 0;
             }
             .card-item {
                 margin: 42px 0 0;
@@ -808,6 +810,7 @@
            .head-block {
               h2 {
                  font-size: 24px;
+                 line-height: 29px;
               }
            }
      }

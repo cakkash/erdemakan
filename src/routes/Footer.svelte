@@ -1,5 +1,5 @@
 <script>
-     import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS, THINKER_PHILOSOPHY, THINKER_PERSPECTIVES, THINKER_STORIES } from '../constans/routePaths.svelte';
+     import { NOMAD_MILESTONES, THINKER, DESIGNER_COMMISSIONED, DESIGNER_STUDIO, CONTACT, HOMEPAGE, CASE_DETAIL, CASE_STUDIES, NOMAD_EXHIBITIONS, THINKER_PHILOSOPHY, THINKER_STORIES } from '../constans/routePaths.svelte';
      import {onDestroy, onMount} from "svelte";
      let isMobile;
 
@@ -89,8 +89,7 @@
                <div class="footer-link-block">
                     <a class="link-head-item" href={THINKER_PHILOSOPHY}>The Thinker</a>
                     <a href={THINKER_PHILOSOPHY}>Philosophy &amp; Practice</a>
-                    <a href={THINKER_PERSPECTIVES}>Perspectives</a>
-                    <a href={THINKER_STORIES}>Stories</a>
+                    <a href={THINKER_STORIES}>Perspectives &amp; Stories</a>
                </div>
                
                <div class="footer-link-block">

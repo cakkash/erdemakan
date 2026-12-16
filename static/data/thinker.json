@@ -4,10 +4,10 @@
       "text_area": [
         "<p>For me, design is a way of reading the world. It exists between culture and industry, memory and progress, instinct and method. I am drawn to the points where these systems collide, especially where East meets West, craft meets technology, and inherited forms encounter contemporary life. These tensions are not simply themes in my work; they are a way of questioning how design takes shape.</p>",
         "<p>I am less interested in style than in the ideas that produce it. I ask how objects acquire meaning, how culture survives translation, how design creates value, and how something can belong to its time without becoming trapped by it. I am interested in what happens when familiar assumptions are disturbed and when different disciplines begin to inform one another. Contradiction is often where the most useful questions begin.</p>",
-        "<p><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Talks</strong>, <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Articles</strong> and <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Boards</strong> collected here extend that enquiry beyond the designed object. They move through cities, rituals, production, business, history and everyday behaviour, shifting between theory and practice. Together, they trace the way I think about design as a cultural and economic act, shaped by context but never confined by it.</p>"
+        "<p><strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Articles</strong> and <strong style=\"font-family: 'HelveticaNeue', Arial, Helvetica, sans-serif; font-weight: 700;\">Dialogues</strong> on Design collected here extend that enquiry beyond the designed object. They move through cities, rituals, production, business, history and everyday behaviour, shifting between theory and practice. Together, they trace the way I think about design as a cultural and economic act, shaped by context but never confined by it.</p>"
       ],
       "talks_video": {
-        "title": "Talks",
+        "title": "Design Dialogues",
         "link_desc": "more on vimeo",
         "more_on_link": "https://vimeo.com/erdemakan",
         "video_card": [
@@ -40,7 +40,7 @@
       "content": [
         {
           "id": "1",
-          "title": "Articles",
+          "title": "Articles on Design",
           "link_desc": "more on medium.com",
           "more_on_link": "https://erdemakan.medium.com",
           "video_card": [
@@ -48,57 +48,49 @@
               "id": "1",
               "img": "/img/articles/articles-img1.jpg",
               "img_mobile": "/img/articles/articles-mobile-img1.jpg",
-              "alt": "articles-img",
-              "desc": "Why Do Designers Wear Black?",
-              "link": "https://erdemakan.medium.com/why-do-designers-wear-black-c575395028f7"
+              "alt": "Why Are There So Many Chairs?",
+              "desc": "Why Are There So Many Chairs?",
+              "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
             },
             {
               "id": "2",
               "img": "/img/articles/articles-img2.jpg",
               "img_mobile": "/img/articles/articles-mobile-img2.jpg",
-              "alt": "articles-img",
-              "desc": "Why Are There So Many Chairs?",
-              "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
+              "alt": "Function Is Not an Ingredient",
+              "desc": "Function Is Not an Ingredient",
+              "link": "https://erdemakan.medium.com/function-is-not-an-ingredient-321aec872354"
             },
             {
               "id": "3",
               "img": "/img/articles/articles-img3.jpg",
               "img_mobile": "/img/articles/articles-mobile-img3.jpg",
-              "alt": "articles-img",
+              "alt": "The Bauhaus Was Not a Style",
+              "desc": "The Bauhaus Was Not a Style",
+              "link": "https://erdemakan.medium.com/the-bauhaus-wa-not-a-style-888e9eaabb76"
+            },
+            {
+              "id": "4",
+              "img": "/img/articles/articles-img4.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img4.jpg",
+              "alt": "What Is a Good Design Drawing?",
+              "desc": "What Is a Good Design Drawing?",
+              "link": "https://erdemakan.medium.com/what-is-a-good-design-drawing-43b52c891e0d"
+            },
+            {
+              "id": "5",
+              "img": "/img/articles/articles-img5.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img5.jpg",
+              "alt": "Would You Put Your Own Money Into It?",
               "desc": "Would You Put Your Own Money Into It?",
               "link": "https://erdemakan.medium.com/would-you-put-your-own-money-into-it-7a5f89e95cfa"
-            }
-          ]
-        },
-        {
-          "id": "2",
-          "title": "Boards",
-          "link_desc": "more on pinterest",
-          "more_on_link": "https://pin.it/2N87oXk",
-          "video_card": [
-            {
-              "id": "1",
-              "img": "/img/boards-img1.jpg",
-              "img_mobile": "/img/boards-mobile-img1.jpg",
-              "alt": "boards-img",
-              "desc": "Vivamus nec tristique dui. Integer in scelerisque justo.",
-              "link": "https://pin.it/2N87oXk"
             },
             {
-              "id": "2",
-              "img": "/img/boards-img2.jpg",
-              "img_mobile": "/img/boards-mobile-img2.jpg",
-              "alt": "boards-img",
-              "desc": "Maecenas mi leo, facilisis et enim sit amet",
-              "link": "https://pin.it/2N87oXk"
-            },
-            {
-              "id": "3",
-              "img": "/img/boards-img3.jpg",
-              "img_mobile": "/img/boards-mobile-img3.jpg",
-              "alt": "boards-img",
-              "desc": "Roncus tempus purus.",
-              "link": "https://pin.it/2N87oXk"
+              "id": "6",
+              "img": "/img/articles/articles-img6.jpg",
+              "img_mobile": "/img/articles/articles-mobile-img6.jpg",
+              "alt": "How Close to the Edge Should Good Design Go?",
+              "desc": "How Close to the Edge Should Good Design Go?",
+              "link": "https://erdemakan.medium.com/how-close-to-the-edge-should-good-design-go-7bbaea5c6fa0"
             }
           ]
         }
@@ -153,124 +145,6 @@
             "Curating extends the same exchange. Each exhibition begins with a question I cannot answer alone.",
             "Whether in a classroom, a jury or an exhibition, I value the exchange itself. Working with others remains one of the best ways I know to keep learning."
           ]
-        }
-      ]
-    },
-    "perspectives": {
-      "series": "On Design",
-      "note": "A series of fourteen essays published on Medium.",
-      "items": [
-        {
-          "title": "Why Are There So Many Chairs?",
-          "description": "Human bodies are not that different, yet we keep designing chairs.",
-          "img": "/img/perspectives/essay-1/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-1/perspective-mobile-img.jpg",
-          "alt": "Why Are There So Many Chairs?",
-          "link": "https://erdemakan.medium.com/why-are-there-so-many-chairs-1ca0b7159a2a"
-        },
-        {
-          "title": "Function Is Not an Ingredient",
-          "description": "The designer proposes an intention; the user completes the function.",
-          "img": "/img/perspectives/essay-2/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-2/perspective-mobile-img.jpg",
-          "alt": "Function Is Not an Ingredient",
-          "link": "https://erdemakan.medium.com/function-is-not-an-ingredient-321aec872354"
-        },
-        {
-          "title": "Perhaps We Should Learn Design History Backwards",
-          "description": "Start with the object you cannot stop looking at, and keep asking where it came from.",
-          "img": "/img/perspectives/essay-3/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-3/perspective-mobile-img.jpg",
-          "alt": "Perhaps We Should Learn Design History Backwards",
-          "link": "https://erdemakan.medium.com"
-        },
-        {
-          "title": "The Bauhaus Was Not a Style",
-          "description": "We copied the chair and the typography, not the habit of making, failing and making again.",
-          "img": "/img/perspectives/essay-4/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-4/perspective-mobile-img.jpg",
-          "alt": "The Bauhaus Was Not a Style",
-          "link": "https://erdemakan.medium.com/the-bauhaus-wa-not-a-style-888e9eaabb76"
-        },
-        {
-          "title": "What Is a Good Design Drawing?",
-          "description": "Not the most impressive one, but the one that moves the design forward.",
-          "img": "/img/perspectives/essay-5/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-5/perspective-mobile-img.jpg",
-          "alt": "What Is a Good Design Drawing?",
-          "link": "https://erdemakan.medium.com/what-is-a-good-design-drawing-43b52c891e0d"
-        },
-        {
-          "title": "Research Begins When the Reference Ends",
-          "description": "References show what exists; research creates evidence of your own.",
-          "img": "/img/perspectives/essay-6/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-6/perspective-mobile-img.jpg",
-          "alt": "Research Begins When the Reference Ends",
-          "link": "https://erdemakan.medium.com"
-        },
-        {
-          "title": "Would You Put Your Own Money Into It?",
-          "description": "Designers become remarkably practical when the tooling money is their own.",
-          "img": "/img/perspectives/essay-7/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-7/perspective-mobile-img.jpg",
-          "alt": "Would You Put Your Own Money Into It?",
-          "link": "https://erdemakan.medium.com/would-you-put-your-own-money-into-it-7a5f89e95cfa"
-        },
-        {
-          "title": "How Close to the Edge Should Good Design Go?",
-          "description": "Different enough to move things forward, not so far that it falls off the table.",
-          "img": "/img/perspectives/essay-8/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-8/perspective-mobile-img.jpg",
-          "alt": "How Close to the Edge Should Good Design Go?",
-          "link": "https://erdemakan.medium.com/how-close-to-the-edge-should-good-design-go-7bbaea5c6fa0"
-        },
-        {
-          "title": "Every Design Is Redesign",
-          "description": "The question is not whether something has been done before, but what exactly we are changing, and why.",
-          "img": "/img/perspectives/essay-9/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-9/perspective-mobile-img.jpg",
-          "alt": "Every Design Is Redesign",
-          "link": "https://erdemakan.medium.com/every-design-is-redesign-c329742f211e"
-        },
-        {
-          "title": "Why Do Designers Wear Black?",
-          "description": "A CEO’s joke, and a serious question behind it: what is the designer at the table there to know?",
-          "img": "/img/perspectives/essay-10/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-10/perspective-mobile-img.jpg",
-          "alt": "Why Do Designers Wear Black?",
-          "link": "https://erdemakan.medium.com/why-do-designers-wear-black-c575395028f7"
-        },
-        {
-          "title": "What Must Never Change?",
-          "description": "When everything becomes negotiable, know what cannot disappear without losing the idea.",
-          "img": "/img/perspectives/essay-11/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-11/perspective-mobile-img.jpg",
-          "alt": "What Must Never Change?",
-          "link": "https://erdemakan.medium.com"
-        },
-        {
-          "title": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
-          "description": "As alternatives become effortless, choosing becomes the harder skill.",
-          "img": "/img/perspectives/essay-12/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-12/perspective-mobile-img.jpg",
-          "alt": "When Possibility Becomes Cheap, Judgement Becomes Valuable",
-          "link": "https://erdemakan.medium.com"
-        },
-        {
-          "title": "Do You Believe in the Aesthetics of Belief?",
-          "description": "Respect for tradition and imitation of tradition are not the same thing.",
-          "img": "/img/perspectives/essay-13/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-13/perspective-mobile-img.jpg",
-          "alt": "Do You Believe in the Aesthetics of Belief?",
-          "link": "https://erdemakan.medium.com"
-        },
-        {
-          "title": "What Are Designers Actually For?",
-          "description": "Not to save the world, but to ask why something should exist at all.",
-          "img": "/img/perspectives/essay-14/perspective-img.jpg",
-          "img_mobile": "/img/perspectives/essay-14/perspective-mobile-img.jpg",
-          "alt": "What Are Designers Actually For?",
-          "link": "https://erdemakan.medium.com"
         }
       ]
     }

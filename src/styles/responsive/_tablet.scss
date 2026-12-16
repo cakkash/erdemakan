@@ -161,7 +161,7 @@
       .talks-container {
          .head-block {
             h2 {
-               font-size: 36px;
+               font-size: 32px;
             }
          }
          .card-item {
@@ -175,11 +175,14 @@
       .content-container {
          .head-block {
             h2 {
-               font-size: 36px;
+               font-size: 32px;
             }
          }
-         .card-item {
-            margin: 0 0 0 16px;
+         .card-block {
+             gap: 24px 16px;
+          }
+          .card-item {
+             margin: 0;
             p {
                font-size: 16px;
                line-height: 22px;
