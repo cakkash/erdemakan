@@ -40,6 +40,12 @@
             color: #000;
             padding: 0 32px 0 0;
         }
+        // Philosophy & Practice: soldaki "How I Think / Work / Learn" başlıkları
+        .title-text.philosophy-title {
+            font-size: 40px;
+            line-height: 48px;
+            color: #BC6F4C;
+        }
     }
     .nomad-right-block {
         width: 83.5%;
@@ -68,6 +74,10 @@
             margin: 0;
             & + p {
                 margin: 12px 0 0;
+            }
+            // Philosophy & Practice: "Beyond Disciplines" gibi blok başlıkları siyah
+            &.block-heading {
+                color: #000;
             }
         }
         // Curated Exhibitions: Dates & Venues, Designers vb. bilgi blokları
