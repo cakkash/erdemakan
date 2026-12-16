@@ -99,7 +99,8 @@
     "philosophy": {
       "sections": [
         {
-          "label": "How I Think",
+          "label": "An Evolving Design Philosophy",
+          "left_label": "How I Think",
           "title": "Finding Balance in Contradictions",
           "paragraphs": [
             "I have always been drawn to opposites. Natural and artificial, technology and craftsmanship, reality and dreams, tradition and modernity. Above all, East and West. Growing up in Istanbul, where different cultures, histories and ways of living coexist, probably made contradictions feel natural to me.",
@@ -111,7 +112,8 @@
           ]
         },
         {
-          "label": "How I Work",
+          "label": "From Thinking to Practice",
+          "left_label": "How I Work",
           "title": "From Crossing Disciplines to Creating Value",
           "blocks": [
             {
@@ -136,7 +138,8 @@
           ]
         },
         {
-          "label": "How I Learn",
+          "label": "Exchange",
+          "left_label": "How I Learn",
           "title": "Thinking and Making Together",
           "paragraphs": [
             "I have always seen design as a collective intellectual process. Some of my most useful questions have come from students, juries and other designers rather than from briefs.",

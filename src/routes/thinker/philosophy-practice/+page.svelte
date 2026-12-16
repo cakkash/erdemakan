@@ -15,7 +15,7 @@
             {#each thinkerData.philosophy.sections as section}
                 <div class="nomad-content-container">
                     <div class="nomad-left-block">
-                        <div class="title-text">{section.label}</div>
+                        <div class="title-text">{section.left_label || section.label}</div>
                     </div>
                     <div class="nomad-right-block">
                         <div class="exhibition-title">{section.label}</div>
